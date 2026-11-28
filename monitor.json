@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-28T18:00:29.668Z",
+  "generated_at": "2026-11-28T22:00:29.566Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3134,8 +3134,8 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "6770",
@@ -3300,8 +3300,8 @@
           "name": "A.J. Brown",
           "position": "WR",
           "team": "NE",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "9502",
@@ -3767,5 +3767,5 @@
     "TB": 11,
     "KC": 12
   },
-  "published_at": "2026-11-28T18:00:29.668Z"
+  "published_at": "2026-11-28T22:00:29.566Z"
 }
