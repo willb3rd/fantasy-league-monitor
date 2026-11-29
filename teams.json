@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-29T17:00:50.830Z",
+  "generated_at": "2026-11-29T19:00:50.676Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -34,7 +34,7 @@
           "position": "WR",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12492",
@@ -1623,5 +1623,5 @@
       ]
     }
   ],
-  "published_at": "2026-11-29T17:00:49.247Z"
+  "published_at": "2026-11-29T19:00:49.246Z"
 }
