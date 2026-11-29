@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-11-28T22:00:31.539Z",
+  "generated_at": "2026-11-29T17:00:50.830Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1509,6 +1509,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -1562,7 +1570,7 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "7523",
@@ -1615,5 +1623,5 @@
       ]
     }
   ],
-  "published_at": "2026-11-28T22:00:29.566Z"
+  "published_at": "2026-11-29T17:00:49.247Z"
 }
