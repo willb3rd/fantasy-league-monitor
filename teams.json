@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-01T21:00:31.223Z",
+  "generated_at": "2026-12-01T22:00:31.099Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -33,8 +33,8 @@
           "name": "Malik Washington",
           "position": "WR",
           "team": "MIA",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "12492",
@@ -1623,5 +1623,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-01T21:00:29.052Z"
+  "published_at": "2026-12-01T22:00:29.001Z"
 }
