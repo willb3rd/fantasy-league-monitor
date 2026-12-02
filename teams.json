@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T11:00:31.381Z",
+  "generated_at": "2026-12-02T13:00:50.541Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -413,14 +413,6 @@
       "waiver_position": 4,
       "players": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -433,6 +425,14 @@
           "name": "Cam Little",
           "position": "K",
           "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-02T11:00:29.438Z"
+  "published_at": "2026-12-02T13:00:48.607Z"
 }
