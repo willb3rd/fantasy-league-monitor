@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-01T22:00:29.001Z",
+  "generated_at": "2026-12-02T03:00:28.947Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,37 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 10,
-  "latest_transaction_id": "1432807143538458624",
-  "latest_transaction_created": 1795970352590,
-  "latest_completed_transaction_id": "1432807143538458624",
+  "transaction_count": 11,
+  "latest_transaction_id": "1433686354687983616",
+  "latest_transaction_created": 1796179972863,
+  "latest_completed_transaction_id": "1433686354687983616",
   "transactions": [
+    {
+      "transaction_id": "1433686354687983616",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796179972863,
+      "status_updated": 1796179972863,
+      "creator_id": "997594557602701312",
+      "creator_team": "dwilliamson4",
+      "roster_ids": [
+        11
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11834",
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 11
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1432807143538458624",
       "type": "free_agent",
@@ -3092,14 +3118,6 @@
           "injury_status": null
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12501",
           "name": "Matthew Golden",
           "position": "WR",
@@ -3280,12 +3298,12 @@
       ],
       "reserve": [
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "12529",
+          "name": "TreVeyon Henderson",
           "position": "RB",
-          "team": "GB",
-          "status": "Active",
-          "injury_status": "Out"
+          "team": "NE",
+          "status": "Inactive",
+          "injury_status": "IR"
         }
       ],
       "bench": [
@@ -3298,14 +3316,6 @@
           "injury_status": null
         },
         {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12501",
           "name": "Matthew Golden",
           "position": "WR",
@@ -3314,12 +3324,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12529",
-          "name": "TreVeyon Henderson",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "NE",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "team": "GB",
+          "status": "Active",
+          "injury_status": "Out"
         },
         {
           "player_id": "5859",
@@ -3756,7 +3766,6 @@
     "11783": 4,
     "11786": 4,
     "11792": 6,
-    "11834": 11,
     "12185": 8,
     "12474": 5,
     "12481": 2,
@@ -3811,5 +3820,5 @@
     "TB": 11,
     "KC": 12
   },
-  "published_at": "2026-12-01T22:00:29.001Z"
+  "published_at": "2026-12-02T03:00:28.947Z"
 }
