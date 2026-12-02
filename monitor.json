@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T09:00:29.111Z",
+  "generated_at": "2026-12-02T11:00:29.438Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,38 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 0,
-  "latest_transaction_id": null,
-  "latest_transaction_created": null,
-  "latest_completed_transaction_id": null,
-  "transactions": [],
+  "transaction_count": 1,
+  "latest_transaction_id": "1433802725035888640",
+  "latest_transaction_created": 1796207717716,
+  "latest_completed_transaction_id": "1433802725035888640",
+  "transactions": [
+    {
+      "transaction_id": "1433802725035888640",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796207717716,
+      "status_updated": 1796207717716,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Love thy Nabers Flowers",
+      "roster_ids": [
+        12
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    }
+  ],
   "rosters": [
     {
       "roster_id": 1,
@@ -3089,14 +3116,6 @@
           "injury_status": null
         },
         {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "2747",
           "name": "Jason Myers",
           "position": "K",
@@ -3187,10 +3206,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "11584",
+          "name": "Bucky Irving",
           "position": "RB",
-          "team": "KC",
+          "team": "TB",
           "status": "Active",
           "injury_status": null
         },
@@ -3219,24 +3238,31 @@
           "injury_status": null
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null
-        }
-      ],
-      "reserve": [
-        {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
         }
       ],
+      "reserve": [],
       "bench": [
         {
           "player_id": "12518",
@@ -3247,26 +3273,18 @@
           "injury_status": null
         },
         {
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13394",
           "name": "Josh Cameron",
           "position": "WR",
           "team": "JAX",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "2747",
-          "name": "Jason Myers",
-          "position": "K",
-          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -3291,14 +3309,6 @@
           "name": "Jordan Mason",
           "position": "RB",
           "team": "MIN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "GB",
-          "name": "GB DST",
-          "position": "DEF",
-          "team": "GB",
           "status": "Active",
           "injury_status": null
         }
@@ -3484,7 +3494,6 @@
     "13345": 8,
     "13346": 6,
     "13394": 12,
-    "13414": 12,
     "13968": 8,
     "DEN": 1,
     "CIN": 2,
@@ -3500,5 +3509,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-02T09:00:29.111Z"
+  "published_at": "2026-12-02T11:00:29.438Z"
 }
