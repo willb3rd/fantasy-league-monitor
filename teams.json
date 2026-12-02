@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T20:00:50.759Z",
+  "generated_at": "2026-12-02T22:00:50.213Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -210,7 +210,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7839",
@@ -610,7 +610,7 @@
           "position": "RB",
           "team": "WAS",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7042",
@@ -978,7 +978,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13345",
@@ -1098,7 +1098,7 @@
           "position": "QB",
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13279",
@@ -1106,7 +1106,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "1479",
@@ -1378,7 +1378,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12522",
@@ -1506,7 +1506,7 @@
           "position": "WR",
           "team": "NYG",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12518",
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-02T20:00:48.642Z"
+  "published_at": "2026-12-02T22:00:48.603Z"
 }
