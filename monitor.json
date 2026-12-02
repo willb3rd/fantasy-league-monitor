@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T03:00:28.947Z",
+  "generated_at": "2026-12-02T09:00:29.111Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
-  "week": "12",
+  "week": "13",
   "week_source": "league_leg",
   "player_mapping": {
     "enabled": true,
@@ -13,7 +13,7 @@
     "database_size": 12229
   },
   "lineup_data": {
-    "source": "sleeper_matchups_week_12",
+    "source": "sleeper_matchups_week_13",
     "verified_rosters": 12,
     "total_rosters": 12,
     "warnings": []
@@ -23,348 +23,11 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 11,
-  "latest_transaction_id": "1433686354687983616",
-  "latest_transaction_created": 1796179972863,
-  "latest_completed_transaction_id": "1433686354687983616",
-  "transactions": [
-    {
-      "transaction_id": "1433686354687983616",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1796179972863,
-      "status_updated": 1796179972863,
-      "creator_id": "997594557602701312",
-      "creator_team": "dwilliamson4",
-      "roster_ids": [
-        11
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "11834",
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 11
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1432807143538458624",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795970352590,
-      "status_updated": 1795970352590,
-      "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
-      "roster_ids": [
-        12
-      ],
-      "adds": [
-        {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "drops": [],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431797790387761152",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1795729704047,
-      "status_updated": 1795756511223,
-      "creator_id": "997594557602701312",
-      "creator_team": "dwilliamson4",
-      "roster_ids": [
-        11
-      ],
-      "adds": [
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 11
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "11579",
-          "name": "Audric Estime",
-          "position": "RB",
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 11
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431749124201385984",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795718101123,
-      "status_updated": 1795718101123,
-      "creator_id": "1032429157571096576",
-      "creator_team": "I didn’t hear no bell",
-      "roster_ids": [
-        6
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "5906",
-          "name": "Dawson Knox",
-          "position": "TE",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 6
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431722723976957952",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795711806819,
-      "status_updated": 1795711806819,
-      "creator_id": "1256653358719053824",
-      "creator_team": "Chuba Chuba Choo Choo",
-      "roster_ids": [
-        7
-      ],
-      "adds": [
-        {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "position": "RB",
-          "team": "CIN",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 7
-        }
-      ],
-      "drops": [],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431721332365611008",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795711475033,
-      "status_updated": 1795711475033,
-      "creator_id": "859001230779871232",
-      "creator_team": "Diamond Dawgz",
-      "roster_ids": [
-        8
-      ],
-      "adds": [
-        {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 8
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 8
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431656757024808960",
-      "type": "waiver",
-      "status": "complete",
-      "created": 1795696079072,
-      "status_updated": 1795856721564,
-      "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
-      "roster_ids": [
-        12
-      ],
-      "adds": [
-        {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "position": "TE",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431656551466160128",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795696030063,
-      "status_updated": 1795696030063,
-      "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
-      "roster_ids": [
-        12
-      ],
-      "adds": [
-        {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "WAS",
-          "name": "WAS DST",
-          "position": "DEF",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431259457731452928",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795601355540,
-      "status_updated": 1795601355540,
-      "creator_id": "997588269191708672",
-      "creator_team": "Jahmyr Force One",
-      "roster_ids": [
-        9
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "11637",
-          "name": "Keon Coleman",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 9
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431231328581320719",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795594649027,
-      "status_updated": 1795594649027,
-      "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
-      "roster_ids": [
-        12
-      ],
-      "adds": [
-        {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
-          "position": "K",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "5189",
-          "name": "Eddy Pineiro",
-          "position": "K",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "waiver_budget": [],
-      "draft_picks": []
-    },
-    {
-      "transaction_id": "1431231267147350016",
-      "type": "free_agent",
-      "status": "complete",
-      "created": 1795594634381,
-      "status_updated": 1795594634381,
-      "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
-      "roster_ids": [
-        12
-      ],
-      "adds": [
-        {
-          "player_id": "WAS",
-          "name": "WAS DST",
-          "position": "DEF",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null,
-          "roster_id": 12
-        }
-      ],
-      "drops": [],
-      "waiver_budget": [],
-      "draft_picks": []
-    }
-  ],
+  "transaction_count": 0,
+  "latest_transaction_id": null,
+  "latest_transaction_created": null,
+  "latest_completed_transaction_id": null,
+  "transactions": [],
   "rosters": [
     {
       "roster_id": 1,
@@ -477,7 +140,7 @@
           "position": "TE",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9500",
@@ -610,7 +273,7 @@
           "position": "TE",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9500",
@@ -622,15 +285,15 @@
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 3
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 4
     },
     {
       "roster_id": 2,
       "owner_id": "997580979944402944",
       "team_name": "Dicker? I barely know her",
       "display_name": "Hellsarmorer",
-      "waiver_position": 3,
+      "waiver_position": 8,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -683,10 +346,10 @@
           "injury_status": null
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
+          "player_id": "5001",
+          "name": "Dalton Schultz",
           "position": "TE",
-          "team": "BAL",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
@@ -696,7 +359,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5947",
@@ -773,12 +436,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "NYG",
+          "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8138",
@@ -810,13 +473,13 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN",
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
           "status": "Active",
           "injury_status": null
         },
@@ -849,6 +512,14 @@
       ],
       "bench": [
         {
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "12534",
           "name": "Kyle Monangai",
           "position": "RB",
@@ -873,10 +544,10 @@
           "injury_status": null
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
+          "player_id": "5001",
+          "name": "Dalton Schultz",
           "position": "TE",
-          "team": "BAL",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
@@ -887,18 +558,10 @@
           "team": "JAX",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "8112",
-          "name": "Drake London",
-          "position": "WR",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
+      "lineup_source": "sleeper_matchups_week_13",
       "matchup_id": 6
     },
     {
@@ -906,7 +569,7 @@
       "owner_id": "726913994950021120",
       "team_name": "America’s Tight End",
       "display_name": "ajpal1323",
-      "waiver_position": 11,
+      "waiver_position": 7,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -1004,7 +667,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8122",
@@ -1012,7 +675,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "8151",
@@ -1020,7 +683,7 @@
           "position": "RB",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "9488",
@@ -1154,7 +817,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8122",
@@ -1162,7 +825,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "8151",
@@ -1170,19 +833,19 @@
           "position": "RB",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 5
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 4
     },
     {
       "roster_id": 4,
       "owner_id": "997584125194194944",
       "team_name": "CommOnEverybody",
       "display_name": "ScreamQuietly69",
-      "waiver_position": 6,
+      "waiver_position": 4,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -1192,7 +855,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "11783",
@@ -1216,7 +879,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12506",
@@ -1406,7 +1069,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "11783",
@@ -1422,7 +1085,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12506",
@@ -1450,15 +1113,15 @@
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 6
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 5
     },
     {
       "roster_id": 5,
       "owner_id": "464852020482797568",
       "team_name": "GnomSayin",
       "display_name": "GnomeSayin69",
-      "waiver_position": 10,
+      "waiver_position": 6,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -1572,7 +1235,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8183",
@@ -1580,7 +1243,7 @@
           "position": "QB",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "JAX",
@@ -1601,14 +1264,6 @@
           "injury_status": null
         },
         {
-          "player_id": "3198",
-          "name": "Derrick Henry",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7611",
           "name": "Rhamondre Stevenson",
           "position": "RB",
@@ -1617,12 +1272,20 @@
           "injury_status": null
         },
         {
-          "player_id": "8167",
-          "name": "Christian Watson",
-          "position": "WR",
-          "team": "GB",
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
+        },
+        {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "8148",
@@ -1633,12 +1296,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12517",
-          "name": "Colston Loveland",
+          "player_id": "7600",
+          "name": "Pat Freiermuth",
           "position": "TE",
-          "team": "CHI",
+          "team": "PIT",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "7564",
@@ -1677,12 +1340,12 @@
       ],
       "bench": [
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
-          "position": "RB",
-          "team": "HOU",
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "position": "TE",
+          "team": "CHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "12718",
@@ -1693,10 +1356,10 @@
           "injury_status": null
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "team": "WAS",
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "position": "RB",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null
         },
@@ -1709,12 +1372,12 @@
           "injury_status": null
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT",
+          "player_id": "8167",
+          "name": "Christian Watson",
+          "position": "WR",
+          "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8183",
@@ -1722,12 +1385,12 @@
           "position": "QB",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 1
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 2
     },
     {
       "roster_id": 6,
@@ -1800,7 +1463,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4866",
@@ -1824,7 +1487,7 @@
           "position": "QB",
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6813",
@@ -1848,7 +1511,7 @@
           "position": "WR",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "MIN",
@@ -1957,7 +1620,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6797",
@@ -1965,7 +1628,7 @@
           "position": "QB",
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7021",
@@ -1981,19 +1644,19 @@
           "position": "WR",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 2
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 1
     },
     {
       "roster_id": 7,
       "owner_id": "1256653358719053824",
       "team_name": "Chuba Chuba Choo Choo",
       "display_name": "03jclif",
-      "waiver_position": 4,
+      "waiver_position": 3,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -2051,7 +1714,7 @@
           "position": "TE",
           "team": "NO",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7547",
@@ -2107,7 +1770,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9997",
@@ -2233,7 +1896,7 @@
           "position": "TE",
           "team": "NO",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8134",
@@ -2257,19 +1920,19 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 3
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 2
     },
     {
       "roster_id": 8,
       "owner_id": "859001230779871232",
       "team_name": "Diamond Dawgz",
       "display_name": "MarkRice92192",
-      "waiver_position": 12,
+      "waiver_position": 10,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -2298,14 +1961,6 @@
           "injury_status": null
         },
         {
-          "player_id": "13296",
-          "name": "Caleb Douglas",
-          "position": "WR",
-          "team": "MIA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13298",
           "name": "KC Concepcion Jr.",
           "position": "WR",
@@ -2318,6 +1973,14 @@
           "name": "Jonah Coleman",
           "position": "RB",
           "team": "DEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null
         },
@@ -2496,18 +2159,18 @@
           "injury_status": null
         },
         {
-          "player_id": "13296",
-          "name": "Caleb Douglas",
-          "position": "WR",
-          "team": "MIA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13298",
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null
         },
@@ -2537,15 +2200,15 @@
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 4
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 5
     },
     {
       "roster_id": 9,
       "owner_id": "997588269191708672",
       "team_name": "Jahmyr Force One",
       "display_name": "ZynDaddyWebb",
-      "waiver_position": 5,
+      "waiver_position": 9,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -2614,20 +2277,20 @@
           "injury_status": null
         },
         {
-          "player_id": "5119",
-          "name": "Jason Sanders",
-          "position": "K",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5872",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "team": "SF",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "7569",
@@ -2696,10 +2359,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
           "position": "RB",
-          "team": "NYJ",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -2712,10 +2375,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9501",
-          "name": "DeMario Douglas",
+          "player_id": "13279",
+          "name": "Carnell Tate",
           "position": "WR",
-          "team": "NE",
+          "team": "TEN",
           "status": "Active",
           "injury_status": null
         },
@@ -2728,20 +2391,12 @@
           "injury_status": null
         },
         {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
-          "position": "RB",
-          "team": "MIN",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
           "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "5119",
-          "name": "Jason Sanders",
-          "position": "K",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "SF",
@@ -2780,14 +2435,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "13279",
-          "name": "Carnell Tate",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "1479",
           "name": "Keenan Allen",
           "position": "WR",
@@ -2804,24 +2451,40 @@
           "injury_status": null
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF",
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9501",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 5
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 6
     },
     {
       "roster_id": 10,
       "owner_id": "997960054936584192",
       "team_name": "McLovin’ It",
       "display_name": "Cynniee",
-      "waiver_position": 7,
+      "waiver_position": 5,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -2863,7 +2526,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12512",
@@ -2935,7 +2598,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "BUF",
@@ -2977,15 +2640,15 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "LV",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
@@ -3048,6 +2711,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12483",
+          "name": "Jack Bech",
+          "position": "WR",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
@@ -3072,14 +2743,6 @@
           "injury_status": null
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Out"
-        },
-        {
           "player_id": "SEA",
           "name": "SEA DST",
           "position": "DEF",
@@ -3089,7 +2752,7 @@
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
+      "lineup_source": "sleeper_matchups_week_13",
       "matchup_id": 1
     },
     {
@@ -3097,7 +2760,7 @@
       "owner_id": "997594557602701312",
       "team_name": "dwilliamson4",
       "display_name": "dwilliamson4",
-      "waiver_position": 9,
+      "waiver_position": 11,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -3126,6 +2789,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12529",
           "name": "TreVeyon Henderson",
           "position": "RB",
@@ -3142,12 +2813,20 @@
           "injury_status": null
         },
         {
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "4034",
@@ -3171,7 +2850,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5859",
@@ -3188,14 +2867,6 @@
           "team": "CIN",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
-          "position": "RB",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": "Sus"
         },
         {
           "player_id": "8146",
@@ -3240,12 +2911,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6806",
-          "name": "J.K. Dobbins",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "DEN",
+          "team": "GB",
           "status": "Active",
-          "injury_status": "Sus"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13281",
@@ -3256,10 +2927,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "12501",
+          "name": "Matthew Golden",
           "position": "WR",
-          "team": "NYJ",
+          "team": "GB",
           "status": "Active",
           "injury_status": null
         },
@@ -3272,12 +2943,12 @@
           "injury_status": null
         },
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
+          "player_id": "9502",
+          "name": "Tank Dell",
           "position": "WR",
-          "team": "WAS",
+          "team": "HOU",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11533",
@@ -3316,20 +2987,28 @@
           "injury_status": null
         },
         {
-          "player_id": "12501",
-          "name": "Matthew Golden",
-          "position": "WR",
-          "team": "GB",
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "team": "GB",
+          "player_id": "13285",
+          "name": "Malachi Fields",
+          "position": "WR",
+          "team": "NYG",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
+        },
+        {
+          "player_id": "13301",
+          "name": "Antonio Williams",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "5859",
@@ -3340,24 +3019,24 @@
           "injury_status": "IR"
         },
         {
-          "player_id": "9502",
-          "name": "Tank Dell",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "HOU",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 4
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 3
     },
     {
       "roster_id": 12,
       "owner_id": "1328994047599071232",
       "team_name": "Love thy Nabers Flowers",
       "display_name": "willb3rd",
-      "waiver_position": 8,
+      "waiver_position": 12,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -3374,14 +3053,6 @@
           "name": "Malik Nabers",
           "position": "WR",
           "team": "NYG",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
@@ -3410,10 +3081,26 @@
           "injury_status": null
         },
         {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
           "team": "SF",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -3426,20 +3113,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
-          "position": "K",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7523",
@@ -3482,10 +3161,10 @@
           "injury_status": null
         },
         {
-          "player_id": "KC",
-          "name": "KC DST",
+          "player_id": "GB",
+          "name": "GB DST",
           "position": "DEF",
-          "team": "KC",
+          "team": "GB",
           "status": "Active",
           "injury_status": null
         }
@@ -3524,10 +3203,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
+          "player_id": "12519",
+          "name": "Luther Burden III",
           "position": "WR",
-          "team": "LAC",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null
         },
@@ -3546,22 +3225,6 @@
           "team": "TB",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
-          "position": "K",
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "KC",
-          "name": "KC DST",
-          "position": "DEF",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "reserve": [
@@ -3571,7 +3234,7 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         }
       ],
       "bench": [
@@ -3584,10 +3247,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12519",
-          "name": "Luther Burden III",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CHI",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null
         },
@@ -3596,6 +3259,14 @@
           "name": "Kaelon Black",
           "position": "RB",
           "team": "SF",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "2747",
+          "name": "Jason Myers",
+          "position": "K",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -3622,11 +3293,19 @@
           "team": "MIN",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
-      "lineup_source": "sleeper_matchups_week_12",
-      "matchup_id": 2
+      "lineup_source": "sleeper_matchups_week_13",
+      "matchup_id": 3
     }
   ],
   "ownership_player_to_roster": {
@@ -3638,6 +3317,7 @@
     "2133": 3,
     "2216": 2,
     "2449": 5,
+    "2747": 12,
     "3163": 3,
     "3198": 5,
     "3294": 10,
@@ -3656,10 +3336,9 @@
     "4983": 4,
     "4984": 4,
     "4993": 9,
-    "5012": 2,
+    "5001": 2,
     "5022": 2,
     "5045": 4,
-    "5119": 9,
     "5844": 8,
     "5846": 12,
     "5850": 11,
@@ -3668,8 +3347,8 @@
     "5892": 10,
     "5947": 2,
     "5967": 8,
+    "6083": 9,
     "6130": 4,
-    "6650": 12,
     "6770": 11,
     "6786": 8,
     "6790": 3,
@@ -3677,7 +3356,6 @@
     "6797": 6,
     "6801": 12,
     "6804": 1,
-    "6806": 11,
     "6813": 6,
     "7002": 7,
     "7021": 6,
@@ -3776,12 +3454,12 @@
     "12501": 11,
     "12506": 4,
     "12507": 7,
-    "12509": 12,
     "12512": 10,
     "12514": 7,
     "12517": 5,
     "12518": 12,
     "12519": 12,
+    "12522": 11,
     "12526": 4,
     "12527": 4,
     "12529": 11,
@@ -3795,17 +3473,19 @@
     "13276": 6,
     "13279": 9,
     "13281": 11,
+    "13285": 11,
     "13286": 3,
     "13287": 5,
     "13294": 3,
-    "13296": 8,
     "13298": 8,
     "13301": 11,
     "13305": 10,
     "13337": 12,
     "13345": 8,
     "13346": 6,
+    "13394": 12,
     "13414": 12,
+    "13968": 8,
     "DEN": 1,
     "CIN": 2,
     "DET": 3,
@@ -3818,7 +3498,7 @@
     "BUF": 10,
     "SEA": 10,
     "TB": 11,
-    "KC": 12
+    "GB": 12
   },
-  "published_at": "2026-12-02T03:00:28.947Z"
+  "published_at": "2026-12-02T09:00:29.111Z"
 }
