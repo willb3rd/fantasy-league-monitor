@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T19:00:48.599Z",
+  "generated_at": "2026-12-02T20:00:48.642Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -398,7 +398,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "421",
@@ -520,7 +520,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8137",
@@ -1878,18 +1878,18 @@
           "injury_status": null
         },
         {
-          "player_id": "7547",
-          "name": "Amon-Ra St. Brown",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
           "position": "WR",
-          "team": "DET",
+          "team": "TB",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "9997",
-          "name": "Zay Flowers",
+          "player_id": "7547",
+          "name": "Amon-Ra St. Brown",
           "position": "WR",
-          "team": "BAL",
+          "team": "DET",
           "status": "Active",
           "injury_status": null
         },
@@ -1902,10 +1902,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -1978,10 +1978,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA",
+          "player_id": "9997",
+          "name": "Zay Flowers",
+          "position": "WR",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null
         }
@@ -3545,5 +3545,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-02T19:00:48.599Z"
+  "published_at": "2026-12-02T20:00:48.642Z"
 }
