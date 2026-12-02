@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T12:00:48.665Z",
+  "generated_at": "2026-12-02T13:00:48.607Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 1,
-  "latest_transaction_id": "1433802725035888640",
-  "latest_transaction_created": 1796207717716,
-  "latest_completed_transaction_id": "1433802725035888640",
+  "transaction_count": 2,
+  "latest_transaction_id": "1433831396798894080",
+  "latest_transaction_created": 1796214553598,
+  "latest_completed_transaction_id": "1433831396798894080",
   "transactions": [
+    {
+      "transaction_id": "1433831396798894080",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796214553598,
+      "status_updated": 1796214553598,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1433802725035888640",
       "type": "free_agent",
@@ -877,14 +913,6 @@
       "total_moves": 0,
       "players": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -897,6 +925,14 @@
           "name": "Cam Little",
           "position": "K",
           "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -1015,20 +1051,20 @@
           "injury_status": null
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
+          "player_id": "7567",
+          "name": "Kenny Gainwell",
           "position": "RB",
-          "team": "NYG",
+          "team": "TB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "LV",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4983",
@@ -1091,14 +1127,6 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11783",
           "name": "Ryan Flournoy",
           "position": "WR",
@@ -1107,18 +1135,26 @@
           "injury_status": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "12469",
+          "name": "Dylan Sampson",
           "position": "RB",
-          "team": "JAX",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12506",
           "name": "Harold Fannin Jr.",
           "position": "TE",
           "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -1131,12 +1167,12 @@
           "injury_status": null
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "TB",
+          "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -3432,7 +3468,6 @@
     "10232": 10,
     "10236": 6,
     "10859": 3,
-    "11435": 4,
     "11533": 11,
     "11539": 3,
     "11560": 9,
@@ -3455,6 +3490,7 @@
     "11786": 4,
     "11792": 6,
     "12185": 8,
+    "12469": 4,
     "12474": 5,
     "12481": 2,
     "12483": 10,
@@ -3509,5 +3545,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-02T12:00:48.665Z"
+  "published_at": "2026-12-02T13:00:48.607Z"
 }
