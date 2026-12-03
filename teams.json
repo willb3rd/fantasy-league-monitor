@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T02:00:50.337Z",
+  "generated_at": "2026-12-03T17:00:18.038Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -841,7 +841,7 @@
           "name": "Tyler Shough",
           "position": "QB",
           "team": "NO",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Out"
         },
         {
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-03T02:00:48.637Z"
+  "published_at": "2026-12-03T17:00:15.553Z"
 }
