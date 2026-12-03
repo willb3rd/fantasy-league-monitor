@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T21:00:15.586Z",
+  "generated_at": "2026-12-03T22:00:15.628Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 4,
-  "latest_transaction_id": "1434026090736664576",
-  "latest_transaction_created": 1796260972249,
-  "latest_completed_transaction_id": "1434026090736664576",
+  "transaction_count": 5,
+  "latest_transaction_id": "1434327935023587328",
+  "latest_transaction_created": 1796332937535,
+  "latest_completed_transaction_id": "1434327935023587328",
   "transactions": [
+    {
+      "transaction_id": "1434327935023587328",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796332937535,
+      "status_updated": 1796332937535,
+      "creator_id": "464852020482797568",
+      "creator_team": "GnomSayin",
+      "roster_ids": [
+        5
+      ],
+      "adds": [
+        {
+          "player_id": "CHI",
+          "name": "CHI DST",
+          "position": "DEF",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 5
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 5
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1434026090736664576",
       "type": "free_agent",
@@ -603,12 +639,12 @@
           "injury_status": null
         },
         {
-          "player_id": "5022",
-          "name": "Dallas Goedert",
+          "player_id": "5001",
+          "name": "Dalton Schultz",
           "position": "TE",
-          "team": "PHI",
+          "team": "HOU",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": null
         },
         {
           "player_id": "8112",
@@ -679,12 +715,12 @@
           "injury_status": null
         },
         {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
+          "player_id": "5022",
+          "name": "Dallas Goedert",
           "position": "TE",
-          "team": "HOU",
+          "team": "PHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "5947",
@@ -1277,14 +1313,6 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13287",
           "name": "Jeremiyah Love",
           "position": "RB",
@@ -1379,6 +1407,14 @@
           "team": "SF",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "CHI",
+          "name": "CHI DST",
+          "position": "DEF",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "JAX",
@@ -1455,10 +1491,10 @@
           "injury_status": null
         },
         {
-          "player_id": "JAX",
-          "name": "JAX DST",
+          "player_id": "CHI",
+          "name": "CHI DST",
           "position": "DEF",
-          "team": "JAX",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null
         }
@@ -1481,14 +1517,6 @@
           "team": "CHI",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "3198",
@@ -1521,6 +1549,14 @@
           "team": "SF",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "JAX",
+          "name": "JAX DST",
+          "position": "DEF",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -3001,7 +3037,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -3035,7 +3071,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4034",
@@ -3585,7 +3621,6 @@
     "12534": 2,
     "12540": 10,
     "12545": 7,
-    "12718": 5,
     "12961": 7,
     "13274": 2,
     "13276": 6,
@@ -3607,6 +3642,7 @@
     "CIN": 2,
     "DET": 3,
     "LAR": 4,
+    "CHI": 5,
     "JAX": 5,
     "MIN": 6,
     "HOU": 7,
@@ -3617,5 +3653,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-03T21:00:15.586Z"
+  "published_at": "2026-12-03T22:00:15.628Z"
 }
