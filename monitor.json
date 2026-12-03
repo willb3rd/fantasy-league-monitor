@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T00:00:48.678Z",
+  "generated_at": "2026-12-03T01:00:48.614Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -775,10 +775,10 @@
           "injury_status": null
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
           "position": "RB",
-          "team": "CHI",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -875,6 +875,14 @@
           "injury_status": null
         },
         {
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "8110",
           "name": "Jake Ferguson",
           "position": "TE",
@@ -889,14 +897,6 @@
           "team": "ARI",
           "status": "Active",
           "injury_status": "Doubtful"
-        },
-        {
-          "player_id": "8151",
-          "name": "Kenneth Walker III",
-          "position": "RB",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -3545,5 +3545,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-03T00:00:48.678Z"
+  "published_at": "2026-12-03T01:00:48.614Z"
 }
