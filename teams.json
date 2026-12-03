@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T21:00:17.569Z",
+  "generated_at": "2026-12-03T22:00:17.444Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -565,14 +565,6 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "12718",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13287",
           "name": "Jeremiyah Love",
           "position": "RB",
@@ -667,6 +659,14 @@
           "team": "SF",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "CHI",
+          "name": "CHI DST",
+          "position": "DEF",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "JAX",
@@ -1458,7 +1458,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-03T21:00:15.586Z"
+  "published_at": "2026-12-03T22:00:15.628Z"
 }
