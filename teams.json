@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T00:00:50.751Z",
+  "generated_at": "2026-12-03T02:00:50.337Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -957,20 +957,20 @@
           "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12185",
           "name": "Spencer Shrader",
           "position": "K",
           "team": "IND",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "13298",
@@ -1003,6 +1003,14 @@
           "team": "BAL",
           "status": "Inactive",
           "injury_status": "IR"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "5844",
@@ -1057,14 +1065,6 @@
           "name": "Bryce Young",
           "position": "QB",
           "team": "CAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
           "status": "Active",
           "injury_status": null
         },
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-03T00:00:48.678Z"
+  "published_at": "2026-12-03T02:00:48.637Z"
 }
