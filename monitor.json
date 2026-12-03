@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-03T01:00:48.614Z",
+  "generated_at": "2026-12-03T02:00:48.637Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,83 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 2,
-  "latest_transaction_id": "1433831396798894080",
-  "latest_transaction_created": 1796214553598,
-  "latest_completed_transaction_id": "1433831396798894080",
+  "transaction_count": 4,
+  "latest_transaction_id": "1434026090736664576",
+  "latest_transaction_created": 1796260972249,
+  "latest_completed_transaction_id": "1434026090736664576",
   "transactions": [
+    {
+      "transaction_id": "1434026090736664576",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796260972249,
+      "status_updated": 1796260972249,
+      "creator_id": "859001230779871232",
+      "creator_team": "Diamond Dawgz",
+      "roster_ids": [
+        8
+      ],
+      "adds": [
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 8
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 8
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1434024265526575104",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796260537086,
+      "status_updated": 1796260537086,
+      "creator_id": "859001230779871232",
+      "creator_team": "Diamond Dawgz",
+      "roster_ids": [
+        8
+      ],
+      "adds": [
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 8
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 8
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1433831396798894080",
       "type": "free_agent",
@@ -2008,20 +2080,20 @@
           "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12185",
           "name": "Spencer Shrader",
           "position": "K",
           "team": "IND",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "13298",
@@ -2054,6 +2126,14 @@
           "team": "BAL",
           "status": "Inactive",
           "injury_status": "IR"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "5844",
@@ -2112,14 +2192,6 @@
           "injury_status": null
         },
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "PIT",
           "name": "PIT DST",
           "position": "DEF",
@@ -2130,18 +2202,18 @@
       ],
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "4943",
+          "name": "Sam Darnold",
           "position": "QB",
-          "team": "CAR",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
+          "player_id": "13345",
+          "name": "Jonah Coleman",
           "position": "RB",
-          "team": "TEN",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null
         },
@@ -2178,18 +2250,18 @@
           "injury_status": null
         },
         {
-          "player_id": "13345",
-          "name": "Jonah Coleman",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "DEN",
+          "team": "TEN",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "12185",
-          "name": "Spencer Shrader",
+          "player_id": "13968",
+          "name": "Drew Stevens",
           "position": "K",
-          "team": "IND",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null
         },
@@ -2214,12 +2286,20 @@
       ],
       "bench": [
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
+          "player_id": "12185",
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "12489",
+          "name": "RJ Harvey",
+          "position": "RB",
+          "team": "DEN",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "13298",
@@ -2228,14 +2308,6 @@
           "team": "CLE",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "13968",
-          "name": "Drew Stevens",
-          "position": "K",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "5844",
@@ -2254,10 +2326,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
+          "player_id": "9228",
+          "name": "Bryce Young",
           "position": "QB",
-          "team": "IND",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null
         }
@@ -3379,6 +3451,7 @@
     "4663": 5,
     "4866": 6,
     "4881": 8,
+    "4943": 8,
     "4983": 4,
     "4984": 4,
     "4993": 9,
@@ -3447,7 +3520,6 @@
     "9221": 8,
     "9224": 2,
     "9228": 8,
-    "9229": 8,
     "9480": 1,
     "9482": 10,
     "9484": 12,
@@ -3475,7 +3547,6 @@
     "11564": 3,
     "11565": 6,
     "11566": 2,
-    "11576": 8,
     "11584": 12,
     "11586": 3,
     "11604": 1,
@@ -3494,6 +3565,7 @@
     "12474": 5,
     "12481": 2,
     "12483": 10,
+    "12489": 8,
     "12490": 4,
     "12492": 1,
     "12495": 10,
@@ -3545,5 +3617,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-03T01:00:48.614Z"
+  "published_at": "2026-12-03T02:00:48.637Z"
 }
