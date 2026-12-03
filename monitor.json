@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-02T23:00:48.630Z",
+  "generated_at": "2026-12-03T00:00:48.678Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2589,7 +2589,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12512",
@@ -2637,7 +2637,7 @@
           "position": "RB",
           "team": "HOU",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8130",
@@ -2695,7 +2695,7 @@
           "position": "RB",
           "team": "HOU",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -2703,7 +2703,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9487",
@@ -3274,12 +3274,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "13394",
+          "name": "Josh Cameron",
           "position": "WR",
-          "team": "CIN",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "2747",
@@ -3317,20 +3317,20 @@
           "injury_status": null
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
           "team": "PIT",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7526",
@@ -3545,5 +3545,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-02T23:00:48.630Z"
+  "published_at": "2026-12-03T00:00:48.678Z"
 }
