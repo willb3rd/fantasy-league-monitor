@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-04T01:00:15.515Z",
+  "generated_at": "2026-12-04T02:00:15.472Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1978,10 +1978,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "LAC",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -2010,10 +2010,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "SEA",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
@@ -3382,10 +3382,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "JAX",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null
         },
@@ -3425,6 +3425,14 @@
           "injury_status": null
         },
         {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
@@ -3439,14 +3447,6 @@
           "team": "CIN",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -3653,5 +3653,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-04T01:00:15.515Z"
+  "published_at": "2026-12-04T02:00:15.472Z"
 }
