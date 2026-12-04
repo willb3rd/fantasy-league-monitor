@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-04T08:00:15.434Z",
+  "generated_at": "2026-12-04T14:00:15.645Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2606,6 +2606,14 @@
           "injury_status": "Questionable"
         },
         {
+          "player_id": "6650",
+          "name": "Chase McLaughlin",
+          "position": "K",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "SF",
           "name": "SF DST",
           "position": "DEF",
@@ -2654,14 +2662,6 @@
           "name": "Alvin Kamara",
           "position": "RB",
           "team": "NO",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
-          "position": "K",
-          "team": "TB",
           "status": "Active",
           "injury_status": null
         },
@@ -3689,5 +3689,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-04T08:00:15.434Z"
+  "published_at": "2026-12-04T14:00:15.645Z"
 }
