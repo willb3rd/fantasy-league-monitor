@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-04T00:00:15.722Z",
+  "generated_at": "2026-12-04T01:00:15.515Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -364,20 +364,20 @@
           "injury_status": null
         },
         {
-          "player_id": "11610",
-          "name": "Malik Washington",
+          "player_id": "9500",
+          "name": "Josh Downs",
           "position": "WR",
-          "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
           "position": "TE",
-          "team": "LV",
+          "team": "WAS",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "7543",
@@ -415,6 +415,22 @@
           "injury_status": null
         },
         {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "11610",
+          "name": "Malik Washington",
+          "position": "WR",
+          "team": "MIA",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
           "player_id": "12492",
           "name": "Pat Bryant",
           "position": "WR",
@@ -431,28 +447,12 @@
           "injury_status": null
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9480",
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "9500",
-          "name": "Josh Downs",
-          "position": "WR",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -1703,10 +1703,10 @@
           "injury_status": null
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "IND",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -1802,10 +1802,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "PIT",
+          "team": "IND",
           "status": "Active",
           "injury_status": null
         },
@@ -3653,5 +3653,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-04T00:00:15.722Z"
+  "published_at": "2026-12-04T01:00:15.515Z"
 }
