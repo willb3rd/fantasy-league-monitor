@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-04T17:00:16.076Z",
+  "generated_at": "2026-12-04T18:00:15.658Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -882,7 +882,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": "Out"
         },
         {
           "player_id": "8151",
@@ -1040,7 +1040,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": "Out"
         }
       ],
       "lineup_verified": true,
@@ -3689,5 +3689,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-04T17:00:16.076Z"
+  "published_at": "2026-12-04T18:00:15.658Z"
 }
