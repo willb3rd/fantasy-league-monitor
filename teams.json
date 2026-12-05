@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T01:00:17.474Z",
+  "generated_at": "2026-12-05T19:00:18.709Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -450,7 +450,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12526",
@@ -529,7 +529,7 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR"
         },
         {
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-05T01:00:15.612Z"
+  "published_at": "2026-12-05T19:00:16.062Z"
 }
