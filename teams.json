@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T19:00:18.709Z",
+  "generated_at": "2026-12-05T21:00:18.239Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -322,7 +322,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13294",
@@ -1615,5 +1615,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-05T19:00:16.062Z"
+  "published_at": "2026-12-05T21:00:15.868Z"
 }
