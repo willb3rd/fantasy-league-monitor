@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T22:00:15.843Z",
+  "generated_at": "2026-12-05T23:00:15.857Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -81,7 +81,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable",
           "roster_id": 8
         }
@@ -2164,7 +2164,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable"
         },
         {
@@ -2370,7 +2370,7 @@
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable"
         },
         {
@@ -2748,7 +2748,7 @@
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -2922,7 +2922,7 @@
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
-          "status": "Active",
+          "status": "Inactive",
           "injury_status": "IR"
         },
         {
@@ -3689,5 +3689,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-05T22:00:15.843Z"
+  "published_at": "2026-12-05T23:00:15.857Z"
 }
