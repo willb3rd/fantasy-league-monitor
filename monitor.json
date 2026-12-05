@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-05T19:00:16.062Z",
+  "generated_at": "2026-12-05T21:00:15.868Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -826,7 +826,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13294",
@@ -1008,7 +1008,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "4037",
@@ -1479,18 +1479,18 @@
           "injury_status": null
         },
         {
-          "player_id": "12474",
-          "name": "Woody Marks",
+          "player_id": "4663",
+          "name": "Austin Ekeler",
           "position": "RB",
-          "team": "HOU",
+          "team": "WAS",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
+          "player_id": "7564",
+          "name": "Ja'Marr Chase",
           "position": "WR",
-          "team": "WAS",
+          "team": "CIN",
           "status": "Active",
           "injury_status": null
         },
@@ -1511,12 +1511,12 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "7564",
-          "name": "Ja'Marr Chase",
+          "player_id": "8167",
+          "name": "Christian Watson",
           "position": "WR",
-          "team": "CIN",
+          "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7042",
@@ -1547,6 +1547,14 @@
       ],
       "bench": [
         {
+          "player_id": "12474",
+          "name": "Woody Marks",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12517",
           "name": "Colston Loveland",
           "position": "TE",
@@ -1555,28 +1563,20 @@
           "injury_status": "Out"
         },
         {
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "3198",
           "name": "Derrick Henry",
           "position": "RB",
           "team": "BAL",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "4663",
-          "name": "Austin Ekeler",
-          "position": "RB",
-          "team": "WAS",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "8167",
-          "name": "Christian Watson",
-          "position": "WR",
-          "team": "GB",
-          "status": "Active",
-          "injury_status": "Questionable"
         },
         {
           "player_id": "8183",
@@ -3689,5 +3689,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-05T19:00:16.062Z"
+  "published_at": "2026-12-05T21:00:15.868Z"
 }
