@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-06T20:00:03.050Z",
+  "generated_at": "2026-12-06T21:00:02.999Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1218,7 +1218,7 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "LAR",
@@ -1351,7 +1351,7 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -1753,7 +1753,7 @@
           "position": "WR",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "MIN",
@@ -1886,7 +1886,7 @@
           "position": "WR",
           "team": "MIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -2288,7 +2288,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9228",
@@ -2330,7 +2330,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6786",
@@ -2776,7 +2776,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12540",
@@ -2914,7 +2914,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "1945",
@@ -3028,7 +3028,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12522",
@@ -3174,7 +3174,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4217",
@@ -3741,5 +3741,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-06T20:00:03.050Z"
+  "published_at": "2026-12-06T21:00:02.999Z"
 }
