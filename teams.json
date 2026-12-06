@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-06T01:00:18.318Z",
+  "generated_at": "2026-12-06T17:00:06.854Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -178,7 +178,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "421",
@@ -650,7 +650,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8183",
@@ -746,7 +746,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4866",
@@ -770,7 +770,7 @@
           "position": "QB",
           "team": "LAC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6813",
@@ -1106,7 +1106,7 @@
           "position": "WR",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "1479",
@@ -1378,7 +1378,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12522",
@@ -1442,7 +1442,7 @@
           "position": "RB",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5859",
@@ -1458,7 +1458,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -1506,7 +1506,7 @@
           "position": "WR",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12518",
@@ -1541,6 +1541,14 @@
           "injury_status": null
         },
         {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "2747",
           "name": "Jason Myers",
           "position": "K",
@@ -1562,7 +1570,7 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "7523",
@@ -1615,5 +1623,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-06T01:00:15.861Z"
+  "published_at": "2026-12-06T17:00:03.302Z"
 }
