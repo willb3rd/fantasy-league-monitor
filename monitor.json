@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-06T01:00:15.861Z",
+  "generated_at": "2026-12-06T03:00:15.864Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3418,12 +3418,12 @@
           "injury_status": null
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "DEN",
+          "team": "CIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "2747",
@@ -3477,12 +3477,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
           "position": "WR",
-          "team": "CIN",
+          "team": "DEN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -3689,5 +3689,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-06T01:00:15.861Z"
+  "published_at": "2026-12-06T03:00:15.864Z"
 }
