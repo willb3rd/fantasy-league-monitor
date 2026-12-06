@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-06T17:00:03.302Z",
+  "generated_at": "2026-12-06T18:00:03.012Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,37 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 7,
-  "latest_transaction_id": "1435346885027049472",
-  "latest_transaction_created": 1796575874147,
-  "latest_completed_transaction_id": "1435346885027049472",
+  "transaction_count": 8,
+  "latest_transaction_id": "1435358883387314176",
+  "latest_transaction_created": 1796578734779,
+  "latest_completed_transaction_id": "1435358883387314176",
   "transactions": [
+    {
+      "transaction_id": "1435358883387314176",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796578734779,
+      "status_updated": 1796578734779,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "7567",
+          "name": "Kenny Gainwell",
+          "position": "RB",
+          "team": "TB",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1435346885027049472",
       "type": "free_agent",
@@ -1187,14 +1213,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
-          "position": "RB",
-          "team": "TB",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
@@ -1221,20 +1239,20 @@
           "injury_status": null
         },
         {
-          "player_id": "7567",
-          "name": "Kenny Gainwell",
+          "player_id": "6130",
+          "name": "Devin Singletary",
           "position": "RB",
-          "team": "TB",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "12469",
+          "name": "Dylan Sampson",
           "position": "RB",
-          "team": "JAX",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "4983",
@@ -1285,16 +1303,7 @@
           "injury_status": null
         }
       ],
-      "reserve": [
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": "Questionable"
-        }
-      ],
+      "reserve": [],
       "bench": [
         {
           "player_id": "11783",
@@ -1305,12 +1314,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "CLE",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "12506",
@@ -1337,12 +1346,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
+          "player_id": "8121",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "lineup_verified": true,
@@ -3601,7 +3610,6 @@
     "7547": 7,
     "7553": 7,
     "7564": 5,
-    "7567": 4,
     "7569": 9,
     "7588": 9,
     "7594": 7,
@@ -3733,5 +3741,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-06T17:00:03.302Z"
+  "published_at": "2026-12-06T18:00:03.012Z"
 }
