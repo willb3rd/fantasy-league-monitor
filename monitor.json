@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-08T06:00:03.255Z",
+  "generated_at": "2026-12-08T13:00:32.983Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,37 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 8,
-  "latest_transaction_id": "1435358883387314176",
-  "latest_transaction_created": 1796578734779,
-  "latest_completed_transaction_id": "1435358883387314176",
+  "transaction_count": 9,
+  "latest_transaction_id": "1436012717067501568",
+  "latest_transaction_created": 1796734620877,
+  "latest_completed_transaction_id": "1436012717067501568",
   "transactions": [
+    {
+      "transaction_id": "1436012717067501568",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796734620877,
+      "status_updated": 1796734620877,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1435358883387314176",
       "type": "free_agent",
@@ -2779,14 +2805,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -2951,14 +2969,6 @@
           "team": "LV",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "12540",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "team": "TEN",
-          "status": "Inactive",
-          "injury_status": "IR"
         },
         {
           "player_id": "13305",
@@ -3706,7 +3716,6 @@
     "12529": 11,
     "12533": 1,
     "12534": 2,
-    "12540": 10,
     "12545": 7,
     "12961": 7,
     "13274": 2,
@@ -3741,5 +3750,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-08T06:00:03.255Z"
+  "published_at": "2026-12-08T13:00:32.983Z"
 }
