@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T18:00:33.676Z",
+  "generated_at": "2026-12-09T19:00:33.151Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -645,8 +645,8 @@
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "13294",
@@ -835,8 +835,8 @@
           "name": "Jadarian Price",
           "position": "RB",
           "team": "SEA",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "4037",
@@ -2796,7 +2796,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12522",
@@ -2942,7 +2942,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4217",
@@ -3221,10 +3221,10 @@
           "injury_status": null
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "5846",
+          "name": "DK Metcalf",
           "position": "WR",
-          "team": "DEN",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -3264,20 +3264,20 @@
           "injury_status": null
         },
         {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
           "status": "Active",
           "injury_status": "Questionable"
+        },
+        {
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -3491,5 +3491,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-09T18:00:33.676Z"
+  "published_at": "2026-12-09T19:00:33.151Z"
 }
