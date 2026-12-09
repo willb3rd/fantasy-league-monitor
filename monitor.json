@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T09:00:32.993Z",
+  "generated_at": "2026-12-09T10:00:32.981Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,38 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 0,
-  "latest_transaction_id": null,
-  "latest_transaction_created": null,
-  "latest_completed_transaction_id": null,
-  "transactions": [],
+  "transaction_count": 1,
+  "latest_transaction_id": "1436319057631522817",
+  "latest_transaction_created": 1796807658159,
+  "latest_completed_transaction_id": "1436319057631522817",
+  "transactions": [
+    {
+      "transaction_id": "1436319057631522817",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796807658159,
+      "status_updated": 1796807658159,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Love thy Nabers Flowers",
+      "roster_ids": [
+        12
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    }
+  ],
   "rosters": [
     {
       "roster_id": 1,
@@ -3064,14 +3091,6 @@
           "injury_status": null
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13414",
           "name": "Kaelon Black",
           "position": "RB",
@@ -3216,32 +3235,23 @@
           "team": "SEA",
           "status": "Active",
           "injury_status": null
-        }
-      ],
-      "reserve": [
+        },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "position": "WR",
-          "team": "CIN",
+          "player_id": "CLE",
+          "name": "CLE DST",
+          "position": "DEF",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
+      "reserve": [],
       "bench": [
         {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
           "team": "KC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
           "status": "Active",
           "injury_status": null
         },
@@ -3262,6 +3272,14 @@
           "injury_status": null
         },
         {
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "position": "WR",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
@@ -3274,14 +3292,6 @@
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "CLE",
-          "name": "CLE DST",
-          "position": "DEF",
-          "team": "CLE",
           "status": "Active",
           "injury_status": null
         }
@@ -3465,7 +3475,6 @@
     "13337": 12,
     "13345": 8,
     "13346": 6,
-    "13394": 12,
     "13414": 12,
     "DEN": 1,
     "CIN": 2,
@@ -3482,5 +3491,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-09T09:00:32.993Z"
+  "published_at": "2026-12-09T10:00:32.981Z"
 }
