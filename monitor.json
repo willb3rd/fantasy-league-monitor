@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T15:00:33.122Z",
+  "generated_at": "2026-12-09T18:00:33.676Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -678,7 +678,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6790",
@@ -844,7 +844,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8110",
@@ -914,7 +914,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12526",
@@ -1095,7 +1095,7 @@
           "position": "TE",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12527",
@@ -1473,7 +1473,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4866",
@@ -1630,7 +1630,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6797",
@@ -2544,7 +2544,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12524",
@@ -2583,8 +2583,8 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "status": "Active",
-          "injury_status": null
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "8130",
@@ -2641,8 +2641,8 @@
           "name": "David Montgomery",
           "position": "RB",
           "team": "HOU",
-          "status": "Active",
-          "injury_status": null
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "12495",
@@ -2682,7 +2682,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "1945",
@@ -3491,5 +3491,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-09T15:00:33.122Z"
+  "published_at": "2026-12-09T18:00:33.676Z"
 }
