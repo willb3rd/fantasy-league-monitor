@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T00:00:33.113Z",
+  "generated_at": "2026-12-09T03:00:33.028Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3221,9 +3221,9 @@
       ],
       "reserve": [
         {
-          "player_id": "12529",
-          "name": "TreVeyon Henderson",
-          "position": "RB",
+          "player_id": "5859",
+          "name": "A.J. Brown",
+          "position": "WR",
           "team": "NE",
           "status": "Inactive",
           "injury_status": "IR"
@@ -3247,6 +3247,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12529",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
           "player_id": "13285",
           "name": "Malachi Fields",
           "position": "WR",
@@ -3261,14 +3269,6 @@
           "team": "WAS",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "5859",
-          "name": "A.J. Brown",
-          "position": "WR",
-          "team": "NE",
-          "status": "Inactive",
-          "injury_status": "IR"
         },
         {
           "player_id": "8146",
@@ -3750,5 +3750,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-09T00:00:33.113Z"
+  "published_at": "2026-12-09T03:00:33.028Z"
 }
