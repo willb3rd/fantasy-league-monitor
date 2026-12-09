@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-09T10:00:32.981Z",
+  "generated_at": "2026-12-09T13:00:33.087Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2629,10 +2629,10 @@
       ],
       "starters": [
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
           "position": "QB",
-          "team": "DAL",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -2653,12 +2653,12 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "HOU",
+          "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
@@ -2693,10 +2693,10 @@
           "injury_status": null
         },
         {
-          "player_id": "BUF",
-          "name": "BUF DST",
+          "player_id": "SEA",
+          "name": "SEA DST",
           "position": "DEF",
-          "team": "BUF",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         }
@@ -2713,18 +2713,18 @@
       ],
       "bench": [
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
+          "player_id": "10218",
+          "name": "Xavier Hutchinson",
           "position": "WR",
-          "team": "LV",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
+          "player_id": "12483",
+          "name": "Jack Bech",
+          "position": "WR",
+          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -2737,6 +2737,14 @@
           "injury_status": null
         },
         {
+          "player_id": "3294",
+          "name": "Dak Prescott",
+          "position": "QB",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
@@ -2745,18 +2753,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
-          "player_id": "SEA",
-          "name": "SEA DST",
+          "player_id": "BUF",
+          "name": "BUF DST",
           "position": "DEF",
-          "team": "SEA",
+          "team": "BUF",
           "status": "Active",
           "injury_status": null
         }
@@ -3491,5 +3491,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-09T10:00:32.981Z"
+  "published_at": "2026-12-09T13:00:33.087Z"
 }
