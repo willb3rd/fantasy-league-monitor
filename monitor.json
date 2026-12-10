@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T22:00:16.238Z",
+  "generated_at": "2026-12-10T23:00:16.199Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -482,7 +482,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7839",
@@ -543,10 +543,10 @@
       ],
       "starters": [
         {
-          "player_id": "11566",
-          "name": "Jayden Daniels",
+          "player_id": "421",
+          "name": "Matthew Stafford",
           "position": "QB",
-          "team": "WAS",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -591,10 +591,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null
         },
@@ -627,6 +627,14 @@
       ],
       "bench": [
         {
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "team": "WAS",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12481",
           "name": "Cam Skattebo",
           "position": "RB",
@@ -635,26 +643,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13274",
           "name": "Germie Bernard",
           "position": "WR",
           "team": "PIT",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "421",
-          "name": "Matthew Stafford",
-          "position": "QB",
-          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -671,6 +663,14 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "8137",
+          "name": "George Pickens",
+          "position": "WR",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null
         }
@@ -2964,7 +2964,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -2998,7 +2998,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4034",
@@ -3216,7 +3216,7 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7523",
@@ -3365,7 +3365,7 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7526",
@@ -3579,5 +3579,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-10T22:00:16.238Z"
+  "published_at": "2026-12-10T23:00:16.199Z"
 }
