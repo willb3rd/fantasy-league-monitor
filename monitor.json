@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T14:00:16.191Z",
+  "generated_at": "2026-12-10T16:00:16.433Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2415,10 +2415,10 @@
       ],
       "starters": [
         {
-          "player_id": "11560",
-          "name": "Caleb Williams",
+          "player_id": "9758",
+          "name": "C.J. Stroud",
           "position": "QB",
-          "team": "CHI",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         },
@@ -2507,6 +2507,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -2535,14 +2543,6 @@
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
-          "position": "QB",
-          "team": "HOU",
           "status": "Active",
           "injury_status": null
         }
@@ -3536,5 +3536,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-10T14:00:16.191Z"
+  "published_at": "2026-12-10T16:00:16.433Z"
 }
