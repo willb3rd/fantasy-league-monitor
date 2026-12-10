@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T01:00:34.772Z",
+  "generated_at": "2026-12-10T14:00:18.350Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1237,14 +1237,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -1485,6 +1477,14 @@
       "waiver_position": 10,
       "players": [
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
@@ -1573,14 +1573,6 @@
           "injury_status": null
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9484",
           "name": "Tucker Kraft",
           "position": "TE",
@@ -1607,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-10T01:00:33.165Z"
+  "published_at": "2026-12-10T14:00:16.191Z"
 }
