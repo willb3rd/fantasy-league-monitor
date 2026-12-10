@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T16:00:16.433Z",
+  "generated_at": "2026-12-10T21:00:16.234Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,37 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 3,
-  "latest_transaction_id": "1436748417542942728",
-  "latest_transaction_created": 1796910025539,
-  "latest_completed_transaction_id": "1436748417542942728",
+  "transaction_count": 4,
+  "latest_transaction_id": "1436846929462976512",
+  "latest_transaction_created": 1796933512611,
+  "latest_completed_transaction_id": "1436846929462976512",
   "transactions": [
+    {
+      "transaction_id": "1436846929462976512",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796933512611,
+      "status_updated": 1796933512611,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "drops": [],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1436748417542942728",
       "type": "free_agent",
@@ -2609,6 +2635,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -2727,6 +2761,14 @@
           "name": "Michael Mayer",
           "position": "TE",
           "team": "LV",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -3505,6 +3547,7 @@
     "12533": 1,
     "12534": 2,
     "12545": 7,
+    "12718": 10,
     "12961": 7,
     "13274": 2,
     "13276": 6,
@@ -3536,5 +3579,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-10T16:00:16.433Z"
+  "published_at": "2026-12-10T21:00:16.234Z"
 }
