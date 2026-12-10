@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T01:00:33.165Z",
+  "generated_at": "2026-12-10T14:00:16.191Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,73 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 1,
-  "latest_transaction_id": "1436319057631522817",
-  "latest_transaction_created": 1796807658159,
-  "latest_completed_transaction_id": "1436319057631522817",
+  "transaction_count": 3,
+  "latest_transaction_id": "1436748417542942728",
+  "latest_transaction_created": 1796910025539,
+  "latest_completed_transaction_id": "1436748417542942728",
   "transactions": [
+    {
+      "transaction_id": "1436748417542942728",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796910025539,
+      "status_updated": 1796910025539,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "12483",
+          "name": "Jack Bech",
+          "position": "WR",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436747836745080832",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796909887065,
+      "status_updated": 1796909887065,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Love thy Nabers Flowers",
+      "roster_ids": [
+        12
+      ],
+      "adds": [
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1436319057631522817",
       "type": "free_agent",
@@ -747,12 +809,12 @@
           "injury_status": null
         },
         {
-          "player_id": "11586",
-          "name": "Blake Corum",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
           "position": "RB",
-          "team": "LAR",
+          "team": "CHI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9488",
@@ -779,12 +841,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "11586",
+          "name": "Blake Corum",
           "position": "RB",
-          "team": "CHI",
+          "team": "LAR",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11539",
@@ -2523,14 +2585,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -2637,12 +2691,12 @@
           "injury_status": null
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
           "position": "RB",
-          "team": "HOU",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -2675,14 +2729,6 @@
           "team": "LV",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": "Questionable"
         },
         {
           "player_id": "1945",
@@ -2721,14 +2767,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "position": "WR",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -2743,6 +2781,14 @@
           "team": "DAL",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "8130",
@@ -3051,6 +3097,14 @@
       "total_moves": 0,
       "players": [
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
@@ -3135,14 +3189,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -3248,6 +3294,14 @@
       "reserve": [],
       "bench": [
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -3276,14 +3330,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -3392,7 +3438,6 @@
     "8183": 5,
     "8210": 1,
     "8228": 1,
-    "8408": 12,
     "9221": 8,
     "9224": 2,
     "9228": 8,
@@ -3422,6 +3467,7 @@
     "11564": 3,
     "11565": 6,
     "11566": 2,
+    "11576": 12,
     "11579": 11,
     "11584": 12,
     "11586": 3,
@@ -3440,7 +3486,6 @@
     "12469": 4,
     "12474": 5,
     "12481": 2,
-    "12483": 10,
     "12489": 8,
     "12490": 4,
     "12492": 1,
@@ -3491,5 +3536,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-10T01:00:33.165Z"
+  "published_at": "2026-12-10T14:00:16.191Z"
 }
