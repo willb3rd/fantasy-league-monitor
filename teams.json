@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T14:00:18.350Z",
+  "generated_at": "2026-12-10T21:00:18.841Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1261,6 +1261,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13305",
           "name": "Mike Washington Jr.",
           "position": "RB",
@@ -1599,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-10T14:00:16.191Z"
+  "published_at": "2026-12-10T21:00:16.234Z"
 }
