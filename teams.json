@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T18:00:18.267Z",
+  "generated_at": "2026-12-11T19:00:18.492Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1221,18 +1221,26 @@
           "injury_status": null
         },
         {
-          "player_id": "10232",
-          "name": "Michael Wilson",
-          "position": "WR",
-          "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
           "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11643",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
           "status": "Active",
           "injury_status": null
         },
@@ -1258,7 +1266,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12524",
@@ -1293,20 +1301,20 @@
           "injury_status": null
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "9482",
@@ -1323,14 +1331,6 @@
           "team": "JAX",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "BUF",
-          "name": "BUF DST",
-          "position": "DEF",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "SEA",
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-11T18:00:16.225Z"
+  "published_at": "2026-12-11T19:00:16.315Z"
 }
