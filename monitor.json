@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T05:00:16.558Z",
+  "generated_at": "2026-12-11T08:00:16.301Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,7 +23,7 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 6,
+  "transaction_count": 7,
   "latest_transaction_id": "1436971773995266048",
   "latest_transaction_created": 1796963277866,
   "latest_completed_transaction_id": "1436971773995266048",
@@ -147,6 +147,42 @@
           "status": "Active",
           "injury_status": null,
           "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436747951971012608",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1796909914537,
+      "status_updated": 1796973307623,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Love thy Nabers Flowers",
+      "roster_ids": [
+        12
+      ],
+      "adds": [
+        {
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
         }
       ],
       "waiver_budget": [],
@@ -2102,7 +2138,7 @@
       "owner_id": "859001230779871232",
       "team_name": "Diamond Dawgz",
       "display_name": "MarkRice92192",
-      "waiver_position": 11,
+      "waiver_position": 10,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -2930,7 +2966,7 @@
       "owner_id": "997594557602701312",
       "team_name": "dwilliamson4",
       "display_name": "dwilliamson4",
-      "waiver_position": 12,
+      "waiver_position": 11,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -3206,7 +3242,7 @@
       "owner_id": "1328994047599071232",
       "team_name": "Love thy Nabers Flowers",
       "display_name": "willb3rd",
-      "waiver_position": 10,
+      "waiver_position": 12,
       "waiver_budget_used": 0,
       "total_moves": 0,
       "players": [
@@ -3307,14 +3343,6 @@
           "injury_status": null
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9509",
           "name": "Bijan Robinson",
           "position": "RB",
@@ -3327,6 +3355,14 @@
           "name": "CLE DST",
           "position": "DEF",
           "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
+          "team": "GB",
           "status": "Active",
           "injury_status": null
         }
@@ -3448,9 +3484,9 @@
           "injury_status": null
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
           "team": "GB",
           "status": "Active",
           "injury_status": null
@@ -3557,7 +3593,6 @@
     "9228": 8,
     "9480": 1,
     "9482": 10,
-    "9484": 12,
     "9487": 10,
     "9488": 3,
     "9500": 1,
@@ -3649,7 +3684,8 @@
     "BUF": 10,
     "SEA": 10,
     "TB": 11,
-    "CLE": 12
+    "CLE": 12,
+    "GB": 12
   },
-  "published_at": "2026-12-11T05:00:16.558Z"
+  "published_at": "2026-12-11T08:00:16.301Z"
 }
