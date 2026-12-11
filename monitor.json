@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-10T23:00:16.199Z",
+  "generated_at": "2026-12-11T00:00:16.198Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -255,7 +255,7 @@
           "position": "TE",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9500",
@@ -396,7 +396,7 @@
           "position": "TE",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -3579,5 +3579,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-10T23:00:16.199Z"
+  "published_at": "2026-12-11T00:00:16.198Z"
 }
