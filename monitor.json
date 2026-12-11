@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T18:00:16.225Z",
+  "generated_at": "2026-12-11T19:00:16.315Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,167 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 7,
-  "latest_transaction_id": "1436971773995266048",
-  "latest_transaction_created": 1796963277866,
-  "latest_completed_transaction_id": "1436971773995266048",
+  "transaction_count": 13,
+  "latest_transaction_id": "1437187152554229760",
+  "latest_transaction_created": 1797014628116,
+  "latest_completed_transaction_id": "1437187152554229760",
   "transactions": [
+    {
+      "transaction_id": "1437187152554229760",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014628116,
+      "status_updated": 1797014628116,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "drops": [],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437187104537837568",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014616668,
+      "status_updated": 1797014616668,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": "Questionable",
+          "roster_id": 10
+        }
+      ],
+      "drops": [],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437187012812632064",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014594799,
+      "status_updated": 1797014594799,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "BUF",
+          "name": "BUF DST",
+          "position": "DEF",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437186977861472256",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014586467,
+      "status_updated": 1797014586467,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "10232",
+          "name": "Michael Wilson",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437186768028844032",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014536438,
+      "status_updated": 1797014536438,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "11643",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "drops": [],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1437186705122676736",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797014521440,
+      "status_updated": 1797014521440,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "5892",
+          "name": "David Montgomery",
+          "position": "RB",
+          "team": "HOU",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1436971773995266048",
       "type": "free_agent",
@@ -2703,18 +2859,26 @@
           "injury_status": null
         },
         {
-          "player_id": "10232",
-          "name": "Michael Wilson",
-          "position": "WR",
-          "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
           "team": "LAC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11643",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
           "status": "Active",
           "injury_status": null
         },
@@ -2740,7 +2904,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12524",
@@ -2775,20 +2939,20 @@
           "injury_status": null
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "8130",
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "9482",
@@ -2805,14 +2969,6 @@
           "team": "JAX",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "BUF",
-          "name": "BUF DST",
-          "position": "DEF",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "SEA",
@@ -2833,20 +2989,20 @@
           "injury_status": null
         },
         {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "CLE",
+          "team": "SEA",
           "status": "Active",
           "injury_status": "Questionable"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
+          "player_id": "11643",
+          "name": "Jaylen Wright",
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": null
         },
         {
           "player_id": "9487",
@@ -2899,12 +3055,12 @@
       ],
       "reserve": [
         {
-          "player_id": "10232",
-          "name": "Michael Wilson",
-          "position": "WR",
-          "team": "ARI",
-          "status": "Inactive",
-          "injury_status": "IR"
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": "Out"
         }
       ],
       "bench": [
@@ -2925,20 +3081,20 @@
           "injury_status": null
         },
         {
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "team": "MIA",
+          "status": "Active",
+          "injury_status": "Doubtful"
+        },
+        {
           "player_id": "3294",
           "name": "Dak Prescott",
           "position": "QB",
           "team": "DAL",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU",
-          "status": "Inactive",
-          "injury_status": "IR"
         },
         {
           "player_id": "8130",
@@ -2949,12 +3105,12 @@
           "injury_status": null
         },
         {
-          "player_id": "BUF",
-          "name": "BUF DST",
-          "position": "DEF",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR"
         }
       ],
       "lineup_verified": true,
@@ -3535,7 +3691,6 @@
     "5850": 11,
     "5859": 11,
     "5872": 9,
-    "5892": 10,
     "5947": 2,
     "5967": 8,
     "5995": 8,
@@ -3586,6 +3741,7 @@
     "8155": 9,
     "8167": 5,
     "8183": 5,
+    "8205": 10,
     "8210": 1,
     "8228": 1,
     "9221": 8,
@@ -3607,9 +3763,9 @@
     "10218": 10,
     "10219": 11,
     "10229": 8,
-    "10232": 10,
     "10236": 6,
     "10859": 3,
+    "11435": 10,
     "11539": 3,
     "11560": 9,
     "11563": 1,
@@ -3627,6 +3783,7 @@
     "11625": 3,
     "11632": 12,
     "11635": 10,
+    "11643": 10,
     "11646": 6,
     "11729": 10,
     "11783": 4,
@@ -3681,11 +3838,10 @@
     "HOU": 7,
     "PIT": 8,
     "SF": 9,
-    "BUF": 10,
     "SEA": 10,
     "TB": 11,
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-11T18:00:16.225Z"
+  "published_at": "2026-12-11T19:00:16.315Z"
 }
