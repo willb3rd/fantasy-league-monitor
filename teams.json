@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T17:00:18.044Z",
+  "generated_at": "2026-12-11T18:00:18.267Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -202,7 +202,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "5947",
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-11T17:00:16.210Z"
+  "published_at": "2026-12-11T18:00:16.225Z"
 }
