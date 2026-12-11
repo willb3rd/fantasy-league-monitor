@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T03:00:16.220Z",
+  "generated_at": "2026-12-11T05:00:16.558Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,83 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 4,
-  "latest_transaction_id": "1436846929462976512",
-  "latest_transaction_created": 1796933512611,
-  "latest_completed_transaction_id": "1436846929462976512",
+  "transaction_count": 6,
+  "latest_transaction_id": "1436971773995266048",
+  "latest_transaction_created": 1796963277866,
+  "latest_completed_transaction_id": "1436971773995266048",
   "transactions": [
+    {
+      "transaction_id": "1436971773995266048",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796963277866,
+      "status_updated": 1796963277866,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1436971639022583808",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796963245686,
+      "status_updated": 1796963245686,
+      "creator_id": "997960054936584192",
+      "creator_team": "McLovin’ It",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13305",
+          "name": "Mike Washington Jr.",
+          "position": "RB",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1436846929462976512",
       "type": "free_agent",
@@ -2611,6 +2683,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -2639,14 +2719,6 @@
           "name": "Konata Mumpfield",
           "position": "WR",
           "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -2809,10 +2881,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
+          "player_id": "11729",
+          "name": "Sione Vaki",
           "position": "RB",
-          "team": "LV",
+          "team": "DET",
           "status": "Active",
           "injury_status": null
         },
@@ -3521,6 +3593,7 @@
     "11632": 12,
     "11635": 10,
     "11646": 6,
+    "11729": 10,
     "11783": 4,
     "11786": 4,
     "11792": 6,
@@ -3559,7 +3632,6 @@
     "13294": 3,
     "13298": 8,
     "13301": 11,
-    "13305": 10,
     "13337": 12,
     "13345": 8,
     "13346": 6,
@@ -3579,5 +3651,5 @@
     "TB": 11,
     "CLE": 12
   },
-  "published_at": "2026-12-11T03:00:16.220Z"
+  "published_at": "2026-12-11T05:00:16.558Z"
 }
