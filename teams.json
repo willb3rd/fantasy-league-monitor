@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T00:00:18.161Z",
+  "generated_at": "2026-12-11T05:00:18.703Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1237,6 +1237,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
@@ -1265,14 +1273,6 @@
           "name": "Konata Mumpfield",
           "position": "WR",
           "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13305",
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-11T00:00:16.198Z"
+  "published_at": "2026-12-11T05:00:16.558Z"
 }
