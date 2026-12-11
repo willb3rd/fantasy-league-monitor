@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T21:00:16.198Z",
+  "generated_at": "2026-12-11T22:00:16.199Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -72,7 +72,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "roster_id": 10
         }
       ],
@@ -690,7 +690,7 @@
           "position": "RB",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12534",
@@ -904,7 +904,7 @@
           "position": "RB",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13274",
@@ -2864,7 +2864,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11635",
@@ -2994,7 +2994,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11643",
@@ -3424,7 +3424,7 @@
           "position": "WR",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12518",
@@ -3578,7 +3578,7 @@
           "position": "WR",
           "team": "NYG",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "2747",
@@ -3843,5 +3843,5 @@
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-11T21:00:16.198Z"
+  "published_at": "2026-12-11T22:00:16.199Z"
 }
