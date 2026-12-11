@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T05:00:18.703Z",
+  "generated_at": "2026-12-11T08:00:18.361Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -938,7 +938,7 @@
       "roster_id": 8,
       "team_name": "Diamond Dawgz",
       "display_name": "MarkRice92192",
-      "waiver_position": 11,
+      "waiver_position": 10,
       "players": [
         {
           "player_id": "10229",
@@ -1346,7 +1346,7 @@
       "roster_id": 11,
       "team_name": "dwilliamson4",
       "display_name": "dwilliamson4",
-      "waiver_position": 12,
+      "waiver_position": 11,
       "players": [
         {
           "player_id": "10219",
@@ -1482,7 +1482,7 @@
       "roster_id": 12,
       "team_name": "Love thy Nabers Flowers",
       "display_name": "willb3rd",
-      "waiver_position": 10,
+      "waiver_position": 12,
       "players": [
         {
           "player_id": "11576",
@@ -1581,14 +1581,6 @@
           "injury_status": null
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9509",
           "name": "Bijan Robinson",
           "position": "RB",
@@ -1603,9 +1595,17 @@
           "team": "CLE",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "GB",
+          "name": "GB DST",
+          "position": "DEF",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
         }
       ]
     }
   ],
-  "published_at": "2026-12-11T05:00:16.558Z"
+  "published_at": "2026-12-11T08:00:16.301Z"
 }
