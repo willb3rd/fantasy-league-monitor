@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-12T22:00:18.212Z",
+  "generated_at": "2026-12-12T23:00:18.384Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1313,7 +1313,7 @@
           "name": "Isiah Pacheco",
           "position": "RB",
           "team": "DET",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "Questionable"
         },
         {
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-12T22:00:16.258Z"
+  "published_at": "2026-12-12T23:00:16.230Z"
 }
