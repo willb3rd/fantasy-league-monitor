@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-12T21:00:16.517Z",
+  "generated_at": "2026-12-12T22:00:16.258Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -46,7 +46,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Inactive",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "roster_id": 10
         }
       ],
@@ -213,7 +213,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Inactive",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "roster_id": 10
         }
       ],
@@ -238,7 +238,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Inactive",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "roster_id": 10
         }
       ],
@@ -2952,7 +2952,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Inactive",
-          "injury_status": "IR"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9482",
@@ -3005,12 +3005,12 @@
           "injury_status": null
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "10218",
+          "name": "Xavier Hutchinson",
           "position": "WR",
-          "team": "JAX",
+          "team": "HOU",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "11635",
@@ -3065,14 +3065,6 @@
       ],
       "bench": [
         {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
-          "position": "WR",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11729",
           "name": "Sione Vaki",
           "position": "RB",
@@ -3110,7 +3102,15 @@
           "position": "RB",
           "team": "DET",
           "status": "Inactive",
-          "injury_status": "IR"
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": "Out"
         }
       ],
       "lineup_verified": true,
@@ -3843,5 +3843,5 @@
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-12T21:00:16.517Z"
+  "published_at": "2026-12-12T22:00:16.258Z"
 }
