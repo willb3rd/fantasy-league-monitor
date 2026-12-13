@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-13T13:00:16.190Z",
+  "generated_at": "2026-12-13T16:00:16.415Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1886,20 +1886,20 @@
       ],
       "starters": [
         {
-          "player_id": "11565",
-          "name": "J.J. McCarthy",
+          "player_id": "6797",
+          "name": "Justin Herbert",
           "position": "QB",
-          "team": "NYG",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
           "position": "RB",
-          "team": "PIT",
+          "team": "IND",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4866",
@@ -1961,6 +1961,14 @@
       "reserve": [],
       "bench": [
         {
+          "player_id": "11565",
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -1985,20 +1993,12 @@
           "injury_status": null
         },
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "7021",
+          "name": "Rico Dowdle",
           "position": "RB",
-          "team": "IND",
+          "team": "PIT",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9756",
@@ -3843,5 +3843,5 @@
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-13T13:00:16.190Z"
+  "published_at": "2026-12-13T16:00:16.415Z"
 }
