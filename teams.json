@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T06:01:00.265Z",
+  "generated_at": "2026-12-15T17:01:00.945Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1480,7 +1480,7 @@
     },
     {
       "roster_id": 12,
-      "team_name": "Love thy Nabers Flowers",
+      "team_name": "Not Dead Yet",
       "display_name": "willb3rd",
       "waiver_position": 7,
       "players": [
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-15T06:00:58.096Z"
+  "published_at": "2026-12-15T17:00:58.443Z"
 }
