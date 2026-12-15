@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T17:00:58.443Z",
+  "generated_at": "2026-12-15T18:00:58.021Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -35,7 +35,7 @@
       "created": 1797014628116,
       "status_updated": 1797014628116,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -61,7 +61,7 @@
       "created": 1797014616668,
       "status_updated": 1797014616668,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -87,7 +87,7 @@
       "created": 1797014594799,
       "status_updated": 1797014594799,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -113,7 +113,7 @@
       "created": 1797014586467,
       "status_updated": 1797014586467,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -139,7 +139,7 @@
       "created": 1797014536438,
       "status_updated": 1797014536438,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -165,7 +165,7 @@
       "created": 1797014521440,
       "status_updated": 1797014521440,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -191,7 +191,7 @@
       "created": 1796963277866,
       "status_updated": 1796963277866,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -227,7 +227,7 @@
       "created": 1796963245686,
       "status_updated": 1796963245686,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -263,7 +263,7 @@
       "created": 1796933512611,
       "status_updated": 1796933512611,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -289,7 +289,7 @@
       "created": 1796910025539,
       "status_updated": 1796910025539,
       "creator_id": "997960054936584192",
-      "creator_team": "McLovin’ It",
+      "creator_team": "McGG go next",
       "roster_ids": [
         10
       ],
@@ -2844,7 +2844,7 @@
     {
       "roster_id": 10,
       "owner_id": "997960054936584192",
-      "team_name": "McLovin’ It",
+      "team_name": "McGG go next",
       "display_name": "Cynniee",
       "waiver_position": 6,
       "waiver_budget_used": 0,
@@ -3843,5 +3843,5 @@
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-15T17:00:58.443Z"
+  "published_at": "2026-12-15T18:00:58.021Z"
 }
