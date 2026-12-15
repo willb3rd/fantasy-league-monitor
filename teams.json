@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T17:01:00.945Z",
+  "generated_at": "2026-12-15T18:01:00.316Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1208,7 +1208,7 @@
     },
     {
       "roster_id": 10,
-      "team_name": "McLovin’ It",
+      "team_name": "McGG go next",
       "display_name": "Cynniee",
       "waiver_position": 6,
       "players": [
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-15T17:00:58.443Z"
+  "published_at": "2026-12-15T18:00:58.021Z"
 }
