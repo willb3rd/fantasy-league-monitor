@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T06:00:58.096Z",
+  "generated_at": "2026-12-15T17:00:58.443Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -315,7 +315,7 @@
       "created": 1796909914537,
       "status_updated": 1796973307623,
       "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
+      "creator_team": "Not Dead Yet",
       "roster_ids": [
         12
       ],
@@ -351,7 +351,7 @@
       "created": 1796909887065,
       "status_updated": 1796909887065,
       "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
+      "creator_team": "Not Dead Yet",
       "roster_ids": [
         12
       ],
@@ -387,7 +387,7 @@
       "created": 1796807658159,
       "status_updated": 1796807658159,
       "creator_id": "1328994047599071232",
-      "creator_team": "Love thy Nabers Flowers",
+      "creator_team": "Not Dead Yet",
       "roster_ids": [
         12
       ],
@@ -3396,7 +3396,7 @@
     {
       "roster_id": 12,
       "owner_id": "1328994047599071232",
-      "team_name": "Love thy Nabers Flowers",
+      "team_name": "Not Dead Yet",
       "display_name": "willb3rd",
       "waiver_position": 7,
       "waiver_budget_used": 0,
@@ -3843,5 +3843,5 @@
     "CLE": 12,
     "GB": 12
   },
-  "published_at": "2026-12-15T06:00:58.096Z"
+  "published_at": "2026-12-15T17:00:58.443Z"
 }
