@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T09:01:00.425Z",
+  "generated_at": "2026-12-16T11:01:00.813Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -413,14 +413,6 @@
       "waiver_position": 7,
       "players": [
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K",
@@ -521,6 +513,14 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "KC",
+          "name": "KC DST",
+          "position": "DEF",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-16T09:00:58.014Z"
+  "published_at": "2026-12-16T11:00:58.027Z"
 }
