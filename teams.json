@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T14:01:00.986Z",
+  "generated_at": "2026-12-16T15:01:00.723Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1208,7 +1208,7 @@
     },
     {
       "roster_id": 10,
-      "team_name": "McGG go next",
+      "team_name": "DICKERS REVENGE",
       "display_name": "Cynniee",
       "waiver_position": 6,
       "players": [
@@ -1233,14 +1233,6 @@
           "name": "Ladd McConkey",
           "position": "WR",
           "team": "LAC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "11643",
-          "name": "Jaylen Wright",
-          "position": "RB",
-          "team": "MIA",
           "status": "Active",
           "injury_status": null
         },
@@ -1309,10 +1301,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8205",
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET",
+          "player_id": "8259",
+          "name": "Cameron Dicker",
+          "position": "K",
+          "team": "LAC",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-16T14:00:58.180Z"
+  "published_at": "2026-12-16T15:00:58.026Z"
 }
