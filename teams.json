@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T17:01:00.436Z",
+  "generated_at": "2026-12-16T18:01:00.634Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1501,6 +1501,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -1529,14 +1537,6 @@
           "name": "Kaelon Black",
           "position": "RB",
           "team": "SF",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -1599,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-16T17:00:58.010Z"
+  "published_at": "2026-12-16T18:00:58.046Z"
 }
