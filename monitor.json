@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T18:00:58.046Z",
+  "generated_at": "2026-12-16T19:00:58.025Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -786,7 +786,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6790",
@@ -952,7 +952,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8110",
@@ -3581,5 +3581,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-16T18:00:58.046Z"
+  "published_at": "2026-12-16T19:00:58.025Z"
 }
