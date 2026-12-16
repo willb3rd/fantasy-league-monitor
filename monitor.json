@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T17:00:58.010Z",
+  "generated_at": "2026-12-16T18:00:58.046Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 3,
-  "latest_transaction_id": "1438938764406702080",
-  "latest_transaction_created": 1797432244926,
-  "latest_completed_transaction_id": "1438938764406702080",
+  "transaction_count": 4,
+  "latest_transaction_id": "1438975642442944512",
+  "latest_transaction_created": 1797441037334,
+  "latest_completed_transaction_id": "1438975642442944512",
   "transactions": [
+    {
+      "transaction_id": "1438975642442944512",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797441037334,
+      "status_updated": 1797441037334,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Not Dead Yet",
+      "roster_ids": [
+        12
+      ],
+      "adds": [
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1438938764406702080",
       "type": "free_agent",
@@ -3130,6 +3166,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12518",
           "name": "Tyler Warren",
           "position": "TE",
@@ -3158,14 +3202,6 @@
           "name": "Kaelon Black",
           "position": "RB",
           "team": "SF",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -3244,12 +3280,12 @@
           "injury_status": null
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "9506",
+          "name": "Sean Tucker",
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11632",
@@ -3303,6 +3339,22 @@
       "reserve": [],
       "bench": [
         {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "13337",
           "name": "Emmett Johnson",
           "position": "RB",
@@ -3319,14 +3371,6 @@
           "injury_status": null
         },
         {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7523",
           "name": "Trevor Lawrence",
           "position": "QB",
@@ -3339,14 +3383,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "9506",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB",
           "status": "Active",
           "injury_status": null
         }
@@ -3389,7 +3425,6 @@
     "5045": 4,
     "5119": 11,
     "5844": 8,
-    "5846": 12,
     "5850": 11,
     "5859": 11,
     "5872": 9,
@@ -3493,6 +3528,7 @@
     "11792": 6,
     "12185": 8,
     "12469": 4,
+    "12472": 12,
     "12474": 5,
     "12481": 2,
     "12489": 8,
@@ -3545,5 +3581,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-16T17:00:58.010Z"
+  "published_at": "2026-12-16T18:00:58.046Z"
 }
