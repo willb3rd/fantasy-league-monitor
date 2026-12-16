@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T18:01:00.316Z",
+  "generated_at": "2026-12-16T09:01:00.425Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
-  "week": "14",
+  "week": "15",
   "teams": [
     {
       "roster_id": 1,
@@ -202,7 +202,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5947",
@@ -274,7 +274,7 @@
       "roster_id": 3,
       "team_name": "America’s Tight End",
       "display_name": "ajpal1323",
-      "waiver_position": 11,
+      "waiver_position": 9,
       "players": [
         {
           "player_id": "10859",
@@ -354,7 +354,7 @@
           "position": "WR",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6790",
@@ -362,7 +362,7 @@
           "position": "RB",
           "team": "CHI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "8110",
@@ -370,7 +370,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8122",
@@ -378,7 +378,7 @@
           "position": "RB",
           "team": "ARI",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8151",
@@ -410,7 +410,7 @@
       "roster_id": 4,
       "team_name": "CommOnEverybody",
       "display_name": "ScreamQuietly69",
-      "waiver_position": 8,
+      "waiver_position": 7,
       "players": [
         {
           "player_id": "11783",
@@ -538,7 +538,7 @@
       "roster_id": 5,
       "team_name": "GnomSayin",
       "display_name": "GnomeSayin69",
-      "waiver_position": 9,
+      "waiver_position": 8,
       "players": [
         {
           "player_id": "12474",
@@ -738,7 +738,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4866",
@@ -938,7 +938,7 @@
       "roster_id": 8,
       "team_name": "Diamond Dawgz",
       "display_name": "MarkRice92192",
-      "waiver_position": 12,
+      "waiver_position": 10,
       "players": [
         {
           "player_id": "10229",
@@ -1050,7 +1050,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9228",
@@ -1250,7 +1250,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -1258,7 +1258,7 @@
           "position": "RB",
           "team": "MIA",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "12512",
@@ -1266,7 +1266,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12524",
@@ -1330,7 +1330,7 @@
           "position": "WR",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "SEA",
@@ -1346,16 +1346,8 @@
       "roster_id": 11,
       "team_name": "dwilliamson4",
       "display_name": "dwilliamson4",
-      "waiver_position": 10,
+      "waiver_position": 11,
       "players": [
-        {
-          "player_id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Out"
-        },
         {
           "player_id": "11579",
           "name": "Audric Estime",
@@ -1389,20 +1381,20 @@
           "injury_status": null
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "position": "WR",
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "13301",
           "name": "Antonio Williams",
           "position": "WR",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "13317",
+          "name": "Ted Hurst III",
+          "position": "WR",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null
         },
         {
           "player_id": "4034",
@@ -1461,6 +1453,14 @@
           "injury_status": null
         },
         {
+          "player_id": "8408",
+          "name": "Jordan Mason",
+          "position": "RB",
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "9502",
           "name": "Tank Dell",
           "position": "WR",
@@ -1482,13 +1482,13 @@
       "roster_id": 12,
       "team_name": "Not Dead Yet",
       "display_name": "willb3rd",
-      "waiver_position": 7,
+      "waiver_position": 12,
       "players": [
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
+          "player_id": "11533",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null
         },
@@ -1541,14 +1541,6 @@
           "injury_status": null
         },
         {
-          "player_id": "2747",
-          "name": "Jason Myers",
-          "position": "K",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
@@ -1581,18 +1573,26 @@
           "injury_status": null
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "CLE",
-          "name": "CLE DST",
-          "position": "DEF",
-          "team": "CLE",
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-15T18:00:58.021Z"
+  "published_at": "2026-12-16T09:00:58.014Z"
 }
