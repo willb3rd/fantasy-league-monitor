@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T09:00:58.014Z",
+  "generated_at": "2026-12-16T11:00:58.027Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,48 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 0,
-  "latest_transaction_id": null,
-  "latest_transaction_created": null,
-  "latest_completed_transaction_id": null,
-  "transactions": [],
+  "transaction_count": 1,
+  "latest_transaction_id": "1438868899541049344",
+  "latest_transaction_created": 1797415587844,
+  "latest_completed_transaction_id": "1438868899541049344",
+  "transactions": [
+    {
+      "transaction_id": "1438868899541049344",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797415587844,
+      "status_updated": 1797415587844,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "KC",
+          "name": "KC DST",
+          "position": "DEF",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    }
+  ],
   "rosters": [
     {
       "roster_id": 1,
@@ -850,14 +887,6 @@
       "total_moves": 0,
       "players": [
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K",
@@ -958,6 +987,14 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "KC",
+          "name": "KC DST",
+          "position": "DEF",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -988,10 +1025,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
           "position": "RB",
-          "team": "CLE",
+          "team": "JAX",
           "status": "Active",
           "injury_status": null
         },
@@ -1020,10 +1057,10 @@
           "injury_status": null
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
-          "position": "WR",
-          "team": "PHI",
+          "player_id": "12506",
+          "name": "Harold Fannin Jr.",
+          "position": "TE",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -1036,10 +1073,10 @@
           "injury_status": null
         },
         {
-          "player_id": "LAR",
-          "name": "LAR DST",
+          "player_id": "KC",
+          "name": "KC DST",
           "position": "DEF",
-          "team": "LAR",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         }
@@ -1047,25 +1084,9 @@
       "reserve": [],
       "bench": [
         {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
+          "player_id": "12469",
+          "name": "Dylan Sampson",
           "position": "RB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "12506",
-          "name": "Harold Fannin Jr.",
-          "position": "TE",
           "team": "CLE",
           "status": "Active",
           "injury_status": null
@@ -1087,10 +1108,26 @@
           "injury_status": null
         },
         {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "8121",
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "LAR",
+          "name": "LAR DST",
+          "position": "DEF",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         }
@@ -2326,10 +2363,10 @@
       ],
       "starters": [
         {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
+          "player_id": "11560",
+          "name": "Caleb Williams",
           "position": "QB",
-          "team": "HOU",
+          "team": "CHI",
           "status": "Active",
           "injury_status": null
         },
@@ -2342,12 +2379,12 @@
           "injury_status": null
         },
         {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
+          "player_id": "7588",
+          "name": "Javonte Williams",
           "position": "RB",
-          "team": "MIN",
+          "team": "DAL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7569",
@@ -2374,10 +2411,10 @@
           "injury_status": null
         },
         {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
+          "position": "RB",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
@@ -2418,10 +2455,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11560",
-          "name": "Caleb Williams",
-          "position": "QB",
-          "team": "CHI",
+          "player_id": "1479",
+          "name": "Keenan Allen",
+          "position": "WR",
+          "team": "SF",
           "status": "Active",
           "injury_status": null
         },
@@ -2442,18 +2479,18 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
           "team": "NE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9758",
+          "name": "C.J. Stroud",
+          "position": "QB",
+          "team": "HOU",
           "status": "Active",
           "injury_status": null
         }
@@ -3202,6 +3239,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11533",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "GB",
           "name": "GB DST",
           "position": "DEF",
@@ -3212,14 +3257,6 @@
       ],
       "reserve": [],
       "bench": [
-        {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
-        },
         {
           "player_id": "13337",
           "name": "Emmett Johnson",
@@ -3408,7 +3445,6 @@
     "11643": 10,
     "11646": 6,
     "11729": 10,
-    "11783": 4,
     "11786": 4,
     "11792": 6,
     "12185": 8,
@@ -3453,6 +3489,7 @@
     "DEN": 1,
     "CIN": 2,
     "DET": 3,
+    "KC": 4,
     "LAR": 4,
     "CHI": 5,
     "JAX": 5,
@@ -3464,5 +3501,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-16T09:00:58.014Z"
+  "published_at": "2026-12-16T11:00:58.027Z"
 }
