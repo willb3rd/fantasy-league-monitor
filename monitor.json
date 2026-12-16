@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T11:00:58.027Z",
+  "generated_at": "2026-12-16T12:00:58.147Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3183,12 +3183,12 @@
       ],
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
           "position": "QB",
-          "team": "JAX",
+          "team": "IND",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9509",
@@ -3207,10 +3207,10 @@
           "injury_status": null
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "11632",
+          "name": "Malik Nabers",
           "position": "WR",
-          "team": "CIN",
+          "team": "NYG",
           "status": "Active",
           "injury_status": null
         },
@@ -3231,10 +3231,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "NYG",
+          "team": "CIN",
           "status": "Active",
           "injury_status": null
         },
@@ -3282,18 +3282,18 @@
           "injury_status": null
         },
         {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "7526",
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
           "status": "Active",
           "injury_status": null
         },
@@ -3501,5 +3501,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-16T11:00:58.027Z"
+  "published_at": "2026-12-16T12:00:58.147Z"
 }
