@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T19:00:57.964Z",
+  "generated_at": "2026-12-17T21:00:57.978Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2461,10 +2461,74 @@
       ],
       "starters": [
         {
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "position": "QB",
+          "team": "CHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13279",
+          "name": "Carnell Tate",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7569",
+          "name": "Nico Collins",
+          "position": "WR",
+          "team": "HOU",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
           "player_id": "6650",
           "name": "Chase McLaughlin",
           "position": "K",
           "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "SF",
+          "name": "SF DST",
+          "position": "DEF",
+          "team": "SF",
           "status": "Active",
           "injury_status": null
         }
@@ -2485,22 +2549,6 @@
           "name": "Tre Tucker",
           "position": "WR",
           "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "11560",
-          "name": "Caleb Williams",
-          "position": "QB",
-          "team": "CHI",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13279",
-          "name": "Carnell Tate",
-          "position": "WR",
-          "team": "TEN",
           "status": "Active",
           "injury_status": null
         },
@@ -2529,46 +2577,6 @@
           "injury_status": null
         },
         {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
-          "position": "TE",
-          "team": "CIN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "position": "WR",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
-          "player_id": "7569",
-          "name": "Nico Collins",
-          "position": "WR",
-          "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "7588",
-          "name": "Javonte Williams",
-          "position": "RB",
-          "team": "DAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -2581,14 +2589,6 @@
           "name": "C.J. Stroud",
           "position": "QB",
           "team": "HOU",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "SF",
-          "name": "SF DST",
-          "position": "DEF",
-          "team": "SF",
           "status": "Active",
           "injury_status": null
         }
@@ -3581,5 +3581,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-17T19:00:57.964Z"
+  "published_at": "2026-12-17T21:00:57.978Z"
 }
