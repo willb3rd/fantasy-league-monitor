@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-17T21:00:57.978Z",
+  "generated_at": "2026-12-17T22:00:57.982Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -93,7 +93,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "roster_id": 10
         }
       ],
@@ -494,7 +494,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "5947",
@@ -644,7 +644,7 @@
           "position": "TE",
           "team": "PHI",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "5947",
@@ -1289,7 +1289,7 @@
           "position": "QB",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4663",
@@ -1329,7 +1329,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8148",
@@ -1345,7 +1345,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8183",
@@ -1387,7 +1387,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "3198",
@@ -1427,7 +1427,7 @@
           "position": "WR",
           "team": "GB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7042",
@@ -1487,7 +1487,7 @@
           "position": "QB",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4663",
@@ -1824,7 +1824,7 @@
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7002",
@@ -1880,7 +1880,7 @@
           "position": "RB",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9753",
@@ -1888,7 +1888,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9997",
@@ -1930,7 +1930,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12514",
@@ -2006,7 +2006,7 @@
           "position": "RB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7002",
@@ -2030,7 +2030,7 @@
           "position": "RB",
           "team": "WAS",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9997",
@@ -2124,7 +2124,7 @@
           "position": "RB",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5995",
@@ -2206,7 +2206,7 @@
           "position": "RB",
           "team": "TEN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6786",
@@ -2440,7 +2440,7 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9758",
@@ -2582,7 +2582,7 @@
           "position": "WR",
           "team": "NE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9758",
@@ -2959,7 +2959,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8146",
@@ -3001,7 +3001,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4034",
@@ -3581,5 +3581,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-17T21:00:57.978Z"
+  "published_at": "2026-12-17T22:00:57.982Z"
 }
