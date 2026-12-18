@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T13:01:00.198Z",
+  "generated_at": "2026-12-18T14:01:00.389Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -136,7 +136,7 @@
     },
     {
       "roster_id": 2,
-      "team_name": "Dicker? I barely know her",
+      "team_name": "Dicker insider",
       "display_name": "Hellsarmorer",
       "waiver_position": 3,
       "players": [
@@ -1599,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-18T13:00:58.044Z"
+  "published_at": "2026-12-18T14:00:58.031Z"
 }
