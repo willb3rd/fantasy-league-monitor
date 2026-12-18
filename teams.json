@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T06:01:00.412Z",
+  "generated_at": "2026-12-18T13:01:00.198Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1208,7 +1208,7 @@
     },
     {
       "roster_id": 10,
-      "team_name": "DICKERS REVENGE",
+      "team_name": "DICKERS FKN USELESS",
       "display_name": "Cynniee",
       "waiver_position": 6,
       "players": [
@@ -1599,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-18T06:00:57.958Z"
+  "published_at": "2026-12-18T13:00:58.044Z"
 }
