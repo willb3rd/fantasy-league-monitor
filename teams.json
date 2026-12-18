@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T14:01:00.389Z",
+  "generated_at": "2026-12-18T16:01:00.204Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1485,6 +1485,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
@@ -1554,7 +1562,7 @@
           "position": "QB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "7526",
@@ -1599,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-18T14:00:58.031Z"
+  "published_at": "2026-12-18T16:00:58.097Z"
 }
