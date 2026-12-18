@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T20:00:58.131Z",
+  "generated_at": "2026-12-18T21:00:58.013Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,119 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 6,
-  "latest_transaction_id": "1439679737449422848",
-  "latest_transaction_created": 1797608906665,
-  "latest_completed_transaction_id": "1439679737449422848",
+  "transaction_count": 9,
+  "latest_transaction_id": "1439757000723398656",
+  "latest_transaction_created": 1797627327666,
+  "latest_completed_transaction_id": "1439757000723398656",
   "transactions": [
+    {
+      "transaction_id": "1439757000723398656",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797627327666,
+      "status_updated": 1797627327666,
+      "creator_id": "997960054936584192",
+      "creator_team": "DICKERS FKN USELESS",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "10222",
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9482",
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1439756643842674688",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797627242579,
+      "status_updated": 1797627242579,
+      "creator_id": "997960054936584192",
+      "creator_team": "DICKERS FKN USELESS",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "10232",
+          "name": "Michael Wilson",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1439756527995990016",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797627214958,
+      "status_updated": 1797627214958,
+      "creator_id": "997960054936584192",
+      "creator_team": "DICKERS FKN USELESS",
+      "roster_ids": [
+        10
+      ],
+      "adds": [
+        {
+          "player_id": "9493",
+          "name": "Puka Nacua",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "roster_id": 10
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 10
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1439679737449422848",
       "type": "free_agent",
@@ -155,7 +263,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "roster_id": 10
         }
       ],
@@ -1068,7 +1176,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12506",
@@ -1190,7 +1298,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4983",
@@ -1958,7 +2066,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "HOU",
@@ -2000,7 +2108,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7547",
@@ -2226,7 +2334,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9228",
@@ -2260,7 +2368,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5967",
@@ -2677,12 +2785,20 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
+          "player_id": "10222",
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "10232",
+          "name": "Michael Wilson",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "11635",
@@ -2698,7 +2814,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12495",
@@ -2715,14 +2831,6 @@
           "team": "CLE",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "12718",
@@ -2765,20 +2873,20 @@
           "injury_status": null
         },
         {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "position": "TE",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9487",
           "name": "Parker Washington",
           "position": "WR",
           "team": "JAX",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9493",
+          "name": "Puka Nacua",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "SEA",
@@ -2790,6 +2898,46 @@
         }
       ],
       "starters": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "status": "Active",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "12512",
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "9493",
+          "name": "Puka Nacua",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "10232",
+          "name": "Michael Wilson",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "10222",
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
         {
           "player_id": "8259",
           "name": "Cameron Dicker",
@@ -2810,14 +2958,6 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11635",
           "name": "Ladd McConkey",
           "position": "WR",
@@ -2826,36 +2966,12 @@
           "injury_status": null
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
           "player_id": "12495",
           "name": "Ollie Gordon II",
           "position": "RB",
           "team": "MIA",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "12512",
-          "name": "Quinshon Judkins",
-          "position": "RB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": "Out"
-        },
-        {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "12718",
@@ -2886,14 +3002,6 @@
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "position": "TE",
-          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -3567,9 +3675,9 @@
     "9228": 8,
     "9229": 12,
     "9480": 1,
-    "9482": 10,
     "9487": 10,
     "9488": 3,
+    "9493": 10,
     "9500": 1,
     "9501": 9,
     "9502": 11,
@@ -3581,10 +3689,11 @@
     "9997": 7,
     "10213": 9,
     "10218": 10,
+    "10222": 10,
     "10229": 8,
+    "10232": 10,
     "10236": 6,
     "10859": 3,
-    "11435": 10,
     "11533": 12,
     "11539": 3,
     "11560": 9,
@@ -3624,7 +3733,6 @@
     "12518": 12,
     "12519": 12,
     "12522": 11,
-    "12524": 10,
     "12526": 4,
     "12527": 4,
     "12533": 1,
@@ -3661,5 +3769,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-18T20:00:58.131Z"
+  "published_at": "2026-12-18T21:00:58.013Z"
 }
