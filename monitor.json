@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T14:00:58.031Z",
+  "generated_at": "2026-12-18T16:00:58.097Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,37 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 4,
-  "latest_transaction_id": "1438975642442944512",
-  "latest_transaction_created": 1797441037334,
-  "latest_completed_transaction_id": "1438975642442944512",
+  "transaction_count": 5,
+  "latest_transaction_id": "1439679737449422848",
+  "latest_transaction_created": 1797608906665,
+  "latest_completed_transaction_id": "1439679737449422848",
   "transactions": [
+    {
+      "transaction_id": "1439679737449422848",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797608906665,
+      "status_updated": 1797608906665,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Not Dead Yet",
+      "roster_ids": [
+        12
+      ],
+      "adds": [
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "drops": [],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1438975642442944512",
       "type": "free_agent",
@@ -3150,6 +3176,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11584",
           "name": "Bucky Irving",
           "position": "RB",
@@ -3219,7 +3253,7 @@
           "position": "QB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "7526",
@@ -3336,8 +3370,25 @@
           "injury_status": null
         }
       ],
-      "reserve": [],
+      "reserve": [
+        {
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "team": "JAX",
+          "status": "Active",
+          "injury_status": "Out"
+        }
+      ],
       "bench": [
+        {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null
+        },
         {
           "player_id": "11584",
           "name": "Bucky Irving",
@@ -3369,14 +3420,6 @@
           "team": "SF",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "team": "JAX",
-          "status": "Active",
-          "injury_status": "Questionable"
         },
         {
           "player_id": "7526",
@@ -3512,6 +3555,7 @@
     "11564": 3,
     "11565": 6,
     "11566": 2,
+    "11576": 12,
     "11579": 11,
     "11584": 12,
     "11586": 3,
@@ -3581,5 +3625,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-18T14:00:58.031Z"
+  "published_at": "2026-12-18T16:00:58.097Z"
 }
