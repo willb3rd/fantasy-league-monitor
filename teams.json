@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T20:01:00.173Z",
+  "generated_at": "2026-12-18T21:01:00.148Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -434,7 +434,7 @@
           "position": "RB",
           "team": "JAX",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12506",
@@ -922,7 +922,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "HOU",
@@ -1050,7 +1050,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9228",
@@ -1221,12 +1221,20 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
+          "player_id": "10222",
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB",
+          "status": "Inactive",
+          "injury_status": "IR"
+        },
+        {
+          "player_id": "10232",
+          "name": "Michael Wilson",
+          "position": "WR",
+          "team": "ARI",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "11635",
@@ -1242,7 +1250,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12495",
@@ -1259,14 +1267,6 @@
           "team": "CLE",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "12524",
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "12718",
@@ -1309,20 +1309,20 @@
           "injury_status": null
         },
         {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "position": "TE",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "9487",
           "name": "Parker Washington",
           "position": "WR",
           "team": "JAX",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9493",
+          "name": "Puka Nacua",
+          "position": "WR",
+          "team": "LAR",
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "SEA",
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-18T20:00:58.131Z"
+  "published_at": "2026-12-18T21:00:58.013Z"
 }
