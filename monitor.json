@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T17:00:58.010Z",
+  "generated_at": "2026-12-18T18:00:58.007Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3021,7 +3021,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -3063,7 +3063,7 @@
           "position": "QB",
           "team": "CIN",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4034",
@@ -3661,5 +3661,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-18T17:00:58.010Z"
+  "published_at": "2026-12-18T18:00:58.007Z"
 }
