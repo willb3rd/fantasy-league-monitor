@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T18:00:58.007Z",
+  "generated_at": "2026-12-18T19:00:57.986Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1910,7 +1910,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7594",
@@ -2016,7 +2016,7 @@
           "position": "TE",
           "team": "ATL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12514",
@@ -2714,7 +2714,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12524",
@@ -2847,7 +2847,7 @@
           "position": "RB",
           "team": "CLE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12524",
@@ -3661,5 +3661,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-18T18:00:58.007Z"
+  "published_at": "2026-12-18T19:00:57.986Z"
 }
