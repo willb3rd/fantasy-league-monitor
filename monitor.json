@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-18T23:00:57.989Z",
+  "generated_at": "2026-12-19T21:00:58.308Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -711,7 +711,7 @@
           "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR"
         },
         {
@@ -747,7 +747,7 @@
           "name": "Brian Robinson Jr.",
           "position": "RB",
           "team": "ATL",
-          "status": "Inactive",
+          "status": "Active",
           "injury_status": "IR"
         }
       ],
@@ -1499,7 +1499,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8148",
@@ -1557,7 +1557,7 @@
           "position": "RB",
           "team": "NE",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "3198",
@@ -2058,7 +2058,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9997",
@@ -2100,7 +2100,7 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9997",
@@ -3769,5 +3769,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-18T23:00:57.989Z"
+  "published_at": "2026-12-19T21:00:58.308Z"
 }
