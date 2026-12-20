@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-20T20:00:57.982Z",
+  "generated_at": "2026-12-20T21:00:58.016Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -972,7 +972,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8122",
@@ -1130,7 +1130,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8122",
@@ -3357,7 +3357,7 @@
           "position": "TE",
           "team": "IND",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12519",
@@ -3429,7 +3429,7 @@
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "GB",
@@ -3455,7 +3455,7 @@
           "position": "RB",
           "team": "ATL",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9506",
@@ -3487,7 +3487,7 @@
           "position": "TE",
           "team": "IND",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6801",
@@ -3769,5 +3769,5 @@
     "TB": 11,
     "GB": 12
   },
-  "published_at": "2026-12-20T20:00:57.982Z"
+  "published_at": "2026-12-20T21:00:58.016Z"
 }
