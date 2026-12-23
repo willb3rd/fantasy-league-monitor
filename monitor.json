@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T15:00:59.084Z",
+  "generated_at": "2026-12-23T18:00:58.846Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -667,7 +667,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8122",
@@ -825,7 +825,7 @@
           "position": "TE",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "8122",
@@ -3028,7 +3028,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "11632",
@@ -3191,6 +3191,22 @@
           "team": "NYG",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "NO",
+          "name": "NO DST",
+          "position": "DEF",
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -3200,7 +3216,7 @@
           "position": "RB",
           "team": "TB",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         }
       ],
       "bench": [
@@ -3237,14 +3253,6 @@
           "injury_status": null
         },
         {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7526",
           "name": "Jaylen Waddle",
           "position": "WR",
@@ -3257,14 +3265,6 @@
           "name": "Anthony Richardson Sr.",
           "position": "QB",
           "team": "IND",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "NO",
-          "name": "NO DST",
-          "position": "DEF",
-          "team": "NO",
           "status": "Active",
           "injury_status": null
         }
@@ -3464,5 +3464,5 @@
     "TB": 11,
     "NO": 12
   },
-  "published_at": "2026-12-23T15:00:59.084Z"
+  "published_at": "2026-12-23T18:00:58.846Z"
 }
