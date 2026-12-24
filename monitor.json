@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-23T23:00:58.864Z",
+  "generated_at": "2026-12-24T00:00:58.809Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3145,18 +3145,18 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": "Questionable"
-        },
-        {
           "player_id": "9506",
           "name": "Sean Tucker",
           "position": "RB",
           "team": "TB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -3221,14 +3221,6 @@
       ],
       "bench": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
@@ -3267,6 +3259,14 @@
           "team": "IND",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Questionable"
         }
       ],
       "lineup_verified": true,
@@ -3464,5 +3464,5 @@
     "TB": 11,
     "NO": 12
   },
-  "published_at": "2026-12-23T23:00:58.864Z"
+  "published_at": "2026-12-24T00:00:58.809Z"
 }
