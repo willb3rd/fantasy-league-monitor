@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T00:00:58.809Z",
+  "generated_at": "2026-12-24T04:00:58.846Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2050,10 +2050,10 @@
       ],
       "starters": [
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
           "position": "QB",
-          "team": "CAR",
+          "team": "LV",
           "status": "Active",
           "injury_status": null
         },
@@ -2082,12 +2082,12 @@
           "injury_status": null
         },
         {
-          "player_id": "10229",
-          "name": "Rashee Rice",
+          "player_id": "13298",
+          "name": "KC Concepcion Jr.",
           "position": "WR",
-          "team": "KC",
+          "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8131",
@@ -2134,28 +2134,20 @@
       ],
       "bench": [
         {
+          "player_id": "10229",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12489",
           "name": "RJ Harvey",
           "position": "RB",
           "team": "DEN",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "13269",
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "13298",
-          "name": "KC Concepcion Jr.",
-          "position": "WR",
-          "team": "CLE",
-          "status": "Active",
-          "injury_status": "Questionable"
         },
         {
           "player_id": "13670",
@@ -2178,6 +2170,14 @@
           "name": "Justice Hill",
           "position": "RB",
           "team": "BAL",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null
         }
@@ -3464,5 +3464,5 @@
     "TB": 11,
     "NO": 12
   },
-  "published_at": "2026-12-24T00:00:58.809Z"
+  "published_at": "2026-12-24T04:00:58.846Z"
 }
