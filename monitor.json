@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T04:00:58.846Z",
+  "generated_at": "2026-12-24T12:00:58.858Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,48 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 0,
-  "latest_transaction_id": null,
-  "latest_transaction_created": null,
-  "latest_completed_transaction_id": null,
-  "transactions": [],
+  "transaction_count": 1,
+  "latest_transaction_id": "1441783001221439488",
+  "latest_transaction_created": 1798110363825,
+  "latest_completed_transaction_id": "1441783001221439488",
+  "transactions": [
+    {
+      "transaction_id": "1441783001221439488",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798110363825,
+      "status_updated": 1798110363825,
+      "creator_id": "997587248801533952",
+      "creator_team": "Hurts Donit?",
+      "roster_ids": [
+        1
+      ],
+      "adds": [
+        {
+          "player_id": "BAL",
+          "name": "BAL DST",
+          "position": "DEF",
+          "team": "BAL",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 1
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "DEN",
+          "name": "DEN DST",
+          "position": "DEF",
+          "team": "DEN",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 1
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    }
+  ],
   "rosters": [
     {
       "roster_id": 1,
@@ -151,10 +188,10 @@
           "injury_status": null
         },
         {
-          "player_id": "DEN",
-          "name": "DEN DST",
+          "player_id": "BAL",
+          "name": "BAL DST",
           "position": "DEF",
-          "team": "DEN",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null
         }
@@ -169,18 +206,18 @@
           "injury_status": null
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "position": "RB",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "8228",
           "name": "Jaylen Warren",
           "position": "RB",
           "team": "PIT",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7543",
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         },
@@ -193,10 +230,10 @@
           "injury_status": null
         },
         {
-          "player_id": "9500",
-          "name": "Josh Downs",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "KC",
+          "team": "DEN",
           "status": "Active",
           "injury_status": null
         },
@@ -209,10 +246,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "7543",
-          "name": "Travis Etienne Jr.",
-          "position": "RB",
-          "team": "NO",
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "position": "WR",
+          "team": "PIT",
           "status": "Active",
           "injury_status": null
         },
@@ -225,10 +262,10 @@
           "injury_status": null
         },
         {
-          "player_id": "DEN",
-          "name": "DEN DST",
+          "player_id": "BAL",
+          "name": "BAL DST",
           "position": "DEF",
-          "team": "DEN",
+          "team": "BAL",
           "status": "Active",
           "injury_status": null
         }
@@ -244,14 +281,6 @@
           "injury_status": null
         },
         {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12533",
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
@@ -260,10 +289,10 @@
           "injury_status": null
         },
         {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "position": "WR",
-          "team": "PIT",
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         },
@@ -280,6 +309,14 @@
           "name": "Brenton Strange",
           "position": "TE",
           "team": "JAX",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9500",
+          "name": "Josh Downs",
+          "position": "WR",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         }
@@ -3449,7 +3486,7 @@
     "13346": 6,
     "13414": 12,
     "13670": 8,
-    "DEN": 1,
+    "BAL": 1,
     "CIN": 2,
     "DET": 3,
     "KC": 4,
@@ -3464,5 +3501,5 @@
     "TB": 11,
     "NO": 12
   },
-  "published_at": "2026-12-24T04:00:58.846Z"
+  "published_at": "2026-12-24T12:00:58.858Z"
 }
