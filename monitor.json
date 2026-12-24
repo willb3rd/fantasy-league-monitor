@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T22:00:58.863Z",
+  "generated_at": "2026-12-24T23:00:58.899Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -161,7 +161,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12492",
@@ -315,7 +315,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5846",
@@ -1899,12 +1899,12 @@
           "injury_status": null
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "12507",
+          "name": "Omarion Hampton",
           "position": "RB",
-          "team": "SEA",
+          "team": "LAC",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "9997",
@@ -1931,10 +1931,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
+          "player_id": "8134",
+          "name": "Khalil Shakir",
           "position": "WR",
-          "team": "TB",
+          "team": "BUF",
           "status": "Active",
           "injury_status": null
         },
@@ -1967,10 +1967,10 @@
       ],
       "bench": [
         {
-          "player_id": "12507",
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "team": "LAC",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
           "status": "Active",
           "injury_status": null
         },
@@ -1999,20 +1999,20 @@
           "injury_status": null
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "position": "WR",
-          "team": "BUF",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "8136",
           "name": "Rachaad White",
           "position": "RB",
           "team": "WAS",
           "status": "Active",
           "injury_status": null
+        },
+        {
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": "Out"
         }
       ],
       "lineup_verified": true,
@@ -3573,5 +3573,5 @@
     "BUF": 12,
     "NO": 12
   },
-  "published_at": "2026-12-24T22:00:58.863Z"
+  "published_at": "2026-12-24T23:00:58.899Z"
 }
