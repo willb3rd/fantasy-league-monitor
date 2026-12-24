@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T12:00:58.858Z",
+  "generated_at": "2026-12-24T18:00:58.852Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 1,
-  "latest_transaction_id": "1441783001221439488",
-  "latest_transaction_created": 1798110363825,
-  "latest_completed_transaction_id": "1441783001221439488",
+  "transaction_count": 2,
+  "latest_transaction_id": "1441883623136464896",
+  "latest_transaction_created": 1798134353960,
+  "latest_completed_transaction_id": "1441883623136464896",
   "transactions": [
+    {
+      "transaction_id": "1441883623136464896",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798134353960,
+      "status_updated": 1798134353960,
+      "creator_id": "859001230779871232",
+      "creator_team": "Diamond Dawgz",
+      "roster_ids": [
+        8
+      ],
+      "adds": [
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 8
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "position": "RB",
+          "team": "BAL",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 8
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1441783001221439488",
       "type": "free_agent",
@@ -2037,14 +2073,6 @@
           "injury_status": null
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "6786",
           "name": "CeeDee Lamb",
           "position": "WR",
@@ -2065,6 +2093,14 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null
         },
@@ -2203,10 +2239,10 @@
           "injury_status": null
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
+          "player_id": "9225",
+          "name": "Tank Bigsby",
           "position": "RB",
-          "team": "BAL",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null
         },
@@ -3349,7 +3385,6 @@
     "5872": 9,
     "5947": 2,
     "5967": 8,
-    "5995": 8,
     "6083": 12,
     "6130": 4,
     "6650": 9,
@@ -3403,6 +3438,7 @@
     "8408": 11,
     "9221": 8,
     "9224": 2,
+    "9225": 8,
     "9228": 8,
     "9229": 12,
     "9480": 1,
@@ -3501,5 +3537,5 @@
     "TB": 11,
     "NO": 12
   },
-  "published_at": "2026-12-24T12:00:58.858Z"
+  "published_at": "2026-12-24T18:00:58.852Z"
 }
