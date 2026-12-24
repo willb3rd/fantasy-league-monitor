@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-24T12:01:00.914Z",
+  "generated_at": "2026-12-24T18:01:01.769Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1021,14 +1021,6 @@
           "injury_status": null
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "6786",
           "name": "CeeDee Lamb",
           "position": "WR",
@@ -1049,6 +1041,14 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "team": "DET",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "9225",
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-24T12:00:58.858Z"
+  "published_at": "2026-12-24T18:00:58.852Z"
 }
