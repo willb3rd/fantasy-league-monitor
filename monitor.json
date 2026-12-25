@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-25T10:00:58.960Z",
+  "generated_at": "2026-12-25T18:00:59.002Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -3262,10 +3262,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
+          "player_id": "11576",
+          "name": "Braelon Allen",
           "position": "RB",
-          "team": "SEA",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null
         },
@@ -3330,10 +3330,10 @@
       ],
       "bench": [
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
           "position": "RB",
-          "team": "NYJ",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null
         },
@@ -3573,5 +3573,5 @@
     "BUF": 12,
     "NO": 12
   },
-  "published_at": "2026-12-25T10:00:58.960Z"
+  "published_at": "2026-12-25T18:00:59.002Z"
 }
