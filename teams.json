@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T06:01:00.997Z",
+  "generated_at": "2026-12-26T08:01:01.706Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -493,18 +493,18 @@
           "injury_status": null
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null
         },
@@ -1607,5 +1607,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-26T06:00:58.859Z"
+  "published_at": "2026-12-26T08:00:58.942Z"
 }
