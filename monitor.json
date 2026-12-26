@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T13:00:58.889Z",
+  "generated_at": "2026-12-26T14:00:58.911Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2227,10 +2227,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13298",
-          "name": "KC Concepcion Jr.",
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
           "position": "WR",
-          "team": "CLE",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -2295,10 +2295,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
+          "player_id": "13298",
+          "name": "KC Concepcion Jr.",
           "position": "WR",
-          "team": "ARI",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         },
@@ -3609,5 +3609,5 @@
     "BUF": 12,
     "NO": 12
   },
-  "published_at": "2026-12-26T13:00:58.889Z"
+  "published_at": "2026-12-26T14:00:58.911Z"
 }
