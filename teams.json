@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T18:01:01.584Z",
+  "generated_at": "2026-12-26T19:01:01.173Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -581,18 +581,18 @@
           "injury_status": null
         },
         {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
-          "position": "QB",
-          "team": "KC",
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "position": "TE",
+          "team": "NE",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "4663",
-          "name": "Austin Ekeler",
-          "position": "RB",
-          "team": "WAS",
+          "player_id": "4046",
+          "name": "Patrick Mahomes",
+          "position": "QB",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -611,14 +611,6 @@
           "team": "CIN",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE",
-          "team": "PIT",
-          "status": "Active",
-          "injury_status": "Out"
         },
         {
           "player_id": "7611",
@@ -1607,5 +1599,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-26T18:00:58.986Z"
+  "published_at": "2026-12-26T19:00:58.819Z"
 }
