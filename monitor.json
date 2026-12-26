@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T08:00:58.942Z",
+  "generated_at": "2026-12-26T13:00:58.889Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2487,20 +2487,20 @@
           "injury_status": null
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
           "position": "RB",
-          "team": "NYJ",
+          "team": "MIN",
           "status": "Active",
           "injury_status": null
         },
         {
-          "player_id": "13279",
-          "name": "Carnell Tate",
+          "player_id": "1479",
+          "name": "Keenan Allen",
           "position": "WR",
-          "team": "TEN",
+          "team": "SF",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "7569",
@@ -2519,12 +2519,12 @@
           "injury_status": null
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "10213",
+          "name": "Tre Tucker",
           "position": "WR",
-          "team": "SF",
+          "team": "LV",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "6650",
@@ -2555,20 +2555,12 @@
       ],
       "bench": [
         {
-          "player_id": "10213",
-          "name": "Tre Tucker",
+          "player_id": "13279",
+          "name": "Carnell Tate",
           "position": "WR",
-          "team": "LV",
+          "team": "TEN",
           "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "1479",
-          "name": "Keenan Allen",
-          "position": "WR",
-          "team": "SF",
-          "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "4035",
@@ -2579,10 +2571,18 @@
           "injury_status": null
         },
         {
-          "player_id": "4199",
-          "name": "Aaron Jones Sr.",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "team": "SF",
+          "status": "Active",
+          "injury_status": "Out"
+        },
+        {
+          "player_id": "8155",
+          "name": "Breece Hall",
           "position": "RB",
-          "team": "MIN",
+          "team": "NYJ",
           "status": "Active",
           "injury_status": null
         },
@@ -3609,5 +3609,5 @@
     "BUF": 12,
     "NO": 12
   },
-  "published_at": "2026-12-26T08:00:58.942Z"
+  "published_at": "2026-12-26T13:00:58.889Z"
 }
