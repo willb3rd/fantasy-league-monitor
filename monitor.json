@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-26T06:00:58.859Z",
+  "generated_at": "2026-12-26T08:00:58.942Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 3,
-  "latest_transaction_id": "1441913953780236288",
-  "latest_transaction_created": 1798141585349,
-  "latest_completed_transaction_id": "1441913953780236288",
+  "transaction_count": 4,
+  "latest_transaction_id": "1442460302716203008",
+  "latest_transaction_created": 1798271845086,
+  "latest_completed_transaction_id": "1442460302716203008",
   "transactions": [
+    {
+      "transaction_id": "1442460302716203008",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798271845086,
+      "status_updated": 1798271845086,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1441913953780236288",
       "type": "free_agent",
@@ -1039,18 +1075,18 @@
           "injury_status": null
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null
         },
@@ -1172,18 +1208,18 @@
           "injury_status": null
         },
         {
-          "player_id": "6130",
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active",
           "injury_status": null
         },
@@ -3422,7 +3458,6 @@
     "5947": 2,
     "5967": 8,
     "6083": 12,
-    "6130": 4,
     "6650": 9,
     "6770": 11,
     "6786": 8,
@@ -3447,6 +3482,7 @@
     "7594": 7,
     "7600": 5,
     "7611": 5,
+    "7694": 4,
     "7839": 2,
     "8110": 3,
     "8112": 2,
@@ -3573,5 +3609,5 @@
     "BUF": 12,
     "NO": 12
   },
-  "published_at": "2026-12-26T06:00:58.859Z"
+  "published_at": "2026-12-26T08:00:58.942Z"
 }
