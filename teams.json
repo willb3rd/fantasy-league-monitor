@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T09:00:55.636Z",
+  "generated_at": "2026-12-30T13:00:59.733Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1469,14 +1469,6 @@
       "waiver_position": 12,
       "players": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
@@ -1599,5 +1591,5 @@
       ]
     }
   ],
-  "published_at": "2026-12-30T09:00:54.165Z"
+  "published_at": "2026-12-30T13:00:57.987Z"
 }
