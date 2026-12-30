@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T22:00:55.298Z",
+  "generated_at": "2026-12-30T23:00:53.498Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -2031,7 +2031,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9225",
@@ -2073,7 +2073,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5967",
@@ -2092,10 +2092,10 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "13670",
-          "name": "Harrison Wallace III",
+          "player_id": "10229",
+          "name": "Rashee Rice",
           "position": "WR",
-          "team": "ARI",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         },
@@ -2144,14 +2144,6 @@
       ],
       "bench": [
         {
-          "player_id": "10229",
-          "name": "Rashee Rice",
-          "position": "WR",
-          "team": "KC",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12489",
           "name": "RJ Harvey",
           "position": "RB",
@@ -2164,6 +2156,14 @@
           "name": "KC Concepcion Jr.",
           "position": "WR",
           "team": "CLE",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13670",
+          "name": "Harrison Wallace III",
+          "position": "WR",
+          "team": "ARI",
           "status": "Active",
           "injury_status": null
         },
@@ -2519,7 +2519,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -2575,7 +2575,7 @@
           "position": "TE",
           "team": "ARI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9487",
@@ -2652,7 +2652,7 @@
           "position": "RB",
           "team": "DET",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -2700,7 +2700,7 @@
           "position": "TE",
           "team": "ARI",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9487",
@@ -2746,7 +2746,7 @@
           "position": "RB",
           "team": "NO",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12501",
@@ -2960,7 +2960,7 @@
           "position": "RB",
           "team": "NO",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12522",
@@ -3455,5 +3455,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2026-12-30T22:00:55.298Z"
+  "published_at": "2026-12-30T23:00:53.498Z"
 }
