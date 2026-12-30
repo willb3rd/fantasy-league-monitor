@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T13:00:57.987Z",
+  "generated_at": "2026-12-30T14:00:54.245Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1063,10 +1063,10 @@
           "injury_status": null
         },
         {
-          "player_id": "LAR",
-          "name": "LAR DST",
+          "player_id": "KC",
+          "name": "KC DST",
           "position": "DEF",
-          "team": "LAR",
+          "team": "KC",
           "status": "Active",
           "injury_status": null
         }
@@ -1114,10 +1114,10 @@
           "injury_status": null
         },
         {
-          "player_id": "KC",
-          "name": "KC DST",
+          "player_id": "LAR",
+          "name": "LAR DST",
           "position": "DEF",
-          "team": "KC",
+          "team": "LAR",
           "status": "Active",
           "injury_status": null
         }
@@ -3455,5 +3455,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2026-12-30T13:00:57.987Z"
+  "published_at": "2026-12-30T14:00:54.245Z"
 }
