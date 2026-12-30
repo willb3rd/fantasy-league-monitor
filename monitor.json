@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T09:00:54.165Z",
+  "generated_at": "2026-12-30T13:00:57.987Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,38 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 0,
-  "latest_transaction_id": null,
-  "latest_transaction_created": null,
-  "latest_completed_transaction_id": null,
-  "transactions": [],
+  "transaction_count": 1,
+  "latest_transaction_id": "1443980821810667520",
+  "latest_transaction_created": 1798634365088,
+  "latest_completed_transaction_id": "1443980821810667520",
+  "transactions": [
+    {
+      "transaction_id": "1443980821810667520",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798634365088,
+      "status_updated": 1798634365088,
+      "creator_id": "1328994047599071232",
+      "creator_team": "Not Dead Yet",
+      "roster_ids": [
+        12
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 12
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    }
+  ],
   "rosters": [
     {
       "roster_id": 1,
@@ -2990,14 +3017,6 @@
       "total_moves": 0,
       "players": [
         {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "11576",
           "name": "Braelon Allen",
           "position": "RB",
@@ -3184,33 +3203,16 @@
           "injury_status": null
         },
         {
-          "player_id": "NO",
-          "name": "NO DST",
+          "player_id": "CLE",
+          "name": "CLE DST",
           "position": "DEF",
-          "team": "NO",
+          "team": "CLE",
           "status": "Active",
           "injury_status": null
         }
       ],
-      "reserve": [
-        {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "position": "RB",
-          "team": "ATL",
-          "status": "Active",
-          "injury_status": "Questionable"
-        }
-      ],
+      "reserve": [],
       "bench": [
-        {
-          "player_id": "11435",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null
-        },
         {
           "player_id": "11628",
           "name": "Marvin Harrison Jr.",
@@ -3244,10 +3246,18 @@
           "injury_status": null
         },
         {
-          "player_id": "CLE",
-          "name": "CLE DST",
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "position": "RB",
+          "team": "ATL",
+          "status": "Active",
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "NO",
+          "name": "NO DST",
           "position": "DEF",
-          "team": "CLE",
+          "team": "NO",
           "status": "Active",
           "injury_status": null
         }
@@ -3369,7 +3379,6 @@
     "10232": 10,
     "10236": 6,
     "10859": 3,
-    "11435": 12,
     "11539": 3,
     "11560": 9,
     "11563": 1,
@@ -3446,5 +3455,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2026-12-30T09:00:54.165Z"
+  "published_at": "2026-12-30T13:00:57.987Z"
 }
