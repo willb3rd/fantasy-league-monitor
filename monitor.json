@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-31T20:00:52.857Z",
+  "generated_at": "2026-12-31T21:00:52.028Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -1424,7 +1424,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "11646",
@@ -1456,7 +1456,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4866",
@@ -1605,7 +1605,7 @@
           "position": "WR",
           "team": "KC",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "13276",
@@ -1621,7 +1621,7 @@
           "position": "WR",
           "team": "CLE",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7021",
@@ -3455,5 +3455,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2026-12-31T20:00:52.857Z"
+  "published_at": "2026-12-31T21:00:52.028Z"
 }
