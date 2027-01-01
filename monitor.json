@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T01:00:52.131Z",
+  "generated_at": "2027-01-01T02:00:51.613Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 1,
-  "latest_transaction_id": "1443980821810667520",
-  "latest_transaction_created": 1798634365088,
-  "latest_completed_transaction_id": "1443980821810667520",
+  "transaction_count": 2,
+  "latest_transaction_id": "1444530967795478528",
+  "latest_transaction_created": 1798765530112,
+  "latest_completed_transaction_id": "1444530967795478528",
   "transactions": [
+    {
+      "transaction_id": "1444530967795478528",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798765530112,
+      "status_updated": 1798765530112,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1443980821810667520",
       "type": "free_agent",
@@ -893,6 +929,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "position": "RB",
@@ -963,14 +1007,6 @@
           "team": "PHI",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "8121",
@@ -1082,6 +1118,14 @@
           "injury_status": null
         },
         {
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "5045",
           "name": "Courtland Sutton",
           "position": "WR",
@@ -1096,14 +1140,6 @@
           "team": "PHI",
           "status": "Active",
           "injury_status": "Questionable"
-        },
-        {
-          "player_id": "7694",
-          "name": "Tommy Tremble",
-          "position": "TE",
-          "team": "CAR",
-          "status": "Active",
-          "injury_status": null
         },
         {
           "player_id": "8121",
@@ -3329,7 +3365,6 @@
     "7588": 9,
     "7594": 7,
     "7611": 5,
-    "7694": 4,
     "7839": 2,
     "8110": 3,
     "8112": 2,
@@ -3403,6 +3438,7 @@
     "12469": 4,
     "12474": 5,
     "12481": 2,
+    "12482": 4,
     "12489": 8,
     "12490": 4,
     "12492": 1,
@@ -3455,5 +3491,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2027-01-01T01:00:52.131Z"
+  "published_at": "2027-01-01T02:00:51.613Z"
 }
