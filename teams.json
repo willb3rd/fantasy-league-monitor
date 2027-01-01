@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T22:00:42.474Z",
+  "generated_at": "2027-01-01T23:00:43.555Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -178,7 +178,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "421",
@@ -681,8 +681,8 @@
           "name": "J.J. McCarthy",
           "position": "QB",
           "team": "NYG",
-          "status": "Active",
-          "injury_status": "Out"
+          "status": "Inactive",
+          "injury_status": "IR"
         },
         {
           "player_id": "11620",
@@ -1138,7 +1138,7 @@
           "position": "WR",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "6650",
@@ -1386,7 +1386,7 @@
           "position": "RB",
           "team": "SF",
           "status": "Active",
-          "injury_status": "Doubtful"
+          "injury_status": "Out"
         },
         {
           "player_id": "4217",
@@ -1591,5 +1591,5 @@
       ]
     }
   ],
-  "published_at": "2027-01-01T22:00:40.712Z"
+  "published_at": "2027-01-01T23:00:40.747Z"
 }
