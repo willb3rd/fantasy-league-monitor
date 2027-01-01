@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T02:00:52.965Z",
+  "generated_at": "2027-01-01T08:00:53.142Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -10,7 +10,7 @@
       "roster_id": 1,
       "team_name": "Hurts Donit?",
       "display_name": "ApeArms",
-      "waiver_position": 9,
+      "waiver_position": 8,
       "players": [
         {
           "player_id": "11563",
@@ -274,7 +274,7 @@
       "roster_id": 3,
       "team_name": "America’s Tight End",
       "display_name": "ajpal1323",
-      "waiver_position": 7,
+      "waiver_position": 12,
       "players": [
         {
           "player_id": "10859",
@@ -317,18 +317,18 @@
           "injury_status": null
         },
         {
-          "player_id": "13286",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "team": "SEA",
-          "status": "Inactive",
-          "injury_status": "IR"
-        },
-        {
           "player_id": "13294",
           "name": "Makai Lemon",
           "position": "WR",
           "team": "PHI",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "13414",
+          "name": "Kaelon Black",
+          "position": "RB",
+          "team": "SF",
           "status": "Active",
           "injury_status": null
         },
@@ -930,7 +930,7 @@
       "roster_id": 8,
       "team_name": "Diamond Dawgz",
       "display_name": "MarkRice92192",
-      "waiver_position": 10,
+      "waiver_position": 9,
       "players": [
         {
           "player_id": "10229",
@@ -1202,7 +1202,7 @@
       "roster_id": 10,
       "team_name": "DICKERS FKN USELESS",
       "display_name": "Cynniee",
-      "waiver_position": 11,
+      "waiver_position": 10,
       "players": [
         {
           "player_id": "10218",
@@ -1330,7 +1330,7 @@
       "roster_id": 11,
       "team_name": "dwilliamson4",
       "display_name": "dwilliamson4",
-      "waiver_position": 8,
+      "waiver_position": 7,
       "players": [
         {
           "player_id": "11579",
@@ -1466,7 +1466,7 @@
       "roster_id": 12,
       "team_name": "Not Dead Yet",
       "display_name": "willb3rd",
-      "waiver_position": 12,
+      "waiver_position": 11,
       "players": [
         {
           "player_id": "11576",
@@ -1591,5 +1591,5 @@
       ]
     }
   ],
-  "published_at": "2027-01-01T02:00:51.613Z"
+  "published_at": "2027-01-01T08:00:51.874Z"
 }
