@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-02T03:00:40.859Z",
+  "generated_at": "2027-01-02T04:00:40.957Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,119 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 4,
-  "latest_transaction_id": "1444921699706343424",
-  "latest_transaction_created": 1798858687858,
-  "latest_completed_transaction_id": "1444921699706343424",
+  "transaction_count": 7,
+  "latest_transaction_id": "1444925632050888704",
+  "latest_transaction_created": 1798859625402,
+  "latest_completed_transaction_id": "1444925632050888704",
   "transactions": [
+    {
+      "transaction_id": "1444925632050888704",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798859625402,
+      "status_updated": 1798859625402,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "2306",
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "KC",
+          "name": "KC DST",
+          "position": "DEF",
+          "team": "KC",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1444924235649675264",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798859292474,
+      "status_updated": 1798859292474,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8121",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
+    {
+      "transaction_id": "1444924186354008087",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798859280722,
+      "status_updated": 1798859280722,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "BUF",
+          "name": "BUF DST",
+          "position": "DEF",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5045",
+          "name": "Courtland Sutton",
+          "position": "WR",
+          "team": "DEN",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1444921699706343424",
       "type": "free_agent",
@@ -993,6 +1101,14 @@
           "injury_status": null
         },
         {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K",
@@ -1057,6 +1173,14 @@
           "injury_status": null
         },
         {
+          "player_id": "2306",
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "4983",
           "name": "DJ Moore",
           "position": "WR",
@@ -1073,14 +1197,6 @@
           "injury_status": null
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
@@ -1089,18 +1205,10 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "KC",
-          "name": "KC DST",
+          "player_id": "BUF",
+          "name": "BUF DST",
           "position": "DEF",
-          "team": "KC",
+          "team": "BUF",
           "status": "Active",
           "injury_status": null
         }
@@ -1131,18 +1239,18 @@
           "injury_status": null
         },
         {
-          "player_id": "12482",
-          "name": "Savion Williams",
-          "position": "WR",
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "12526",
           "name": "Tetairoa McMillan",
           "position": "WR",
           "team": "CAR",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
           "status": "Active",
           "injury_status": null
         },
@@ -1171,10 +1279,10 @@
           "injury_status": null
         },
         {
-          "player_id": "KC",
-          "name": "KC DST",
+          "player_id": "BUF",
+          "name": "BUF DST",
           "position": "DEF",
-          "team": "KC",
+          "team": "BUF",
           "status": "Active",
           "injury_status": null
         }
@@ -1198,6 +1306,22 @@
           "injury_status": null
         },
         {
+          "player_id": "12482",
+          "name": "Savion Williams",
+          "position": "WR",
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
+          "player_id": "2306",
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "4983",
           "name": "DJ Moore",
           "position": "WR",
@@ -1206,28 +1330,12 @@
           "injury_status": "Out"
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
           "player_id": "7525",
           "name": "DeVonta Smith",
           "position": "WR",
           "team": "PHI",
           "status": "Active",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "lineup_verified": true,
@@ -3383,6 +3491,7 @@
     "1945": 10,
     "2133": 3,
     "2216": 2,
+    "2306": 4,
     "2449": 5,
     "3163": 3,
     "3198": 5,
@@ -3404,7 +3513,6 @@
     "4993": 9,
     "5001": 2,
     "5022": 2,
-    "5045": 4,
     "5119": 11,
     "5844": 8,
     "5846": 1,
@@ -3440,7 +3548,6 @@
     "7839": 2,
     "8110": 3,
     "8112": 2,
-    "8121": 4,
     "8122": 3,
     "8126": 7,
     "8130": 10,
@@ -3505,6 +3612,7 @@
     "11637": 4,
     "11646": 6,
     "11729": 10,
+    "11783": 4,
     "11786": 4,
     "11792": 6,
     "12185": 8,
@@ -3551,7 +3659,7 @@
     "BAL": 1,
     "CIN": 2,
     "DET": 3,
-    "KC": 4,
+    "BUF": 4,
     "CHI": 5,
     "JAX": 5,
     "MIN": 6,
@@ -3563,5 +3671,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2027-01-02T03:00:40.859Z"
+  "published_at": "2027-01-02T04:00:40.957Z"
 }
