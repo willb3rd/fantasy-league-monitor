@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2027-01-01T23:00:40.747Z",
+  "generated_at": "2027-01-02T03:00:40.859Z",
   "league_id": "1374067474252701696",
   "league_name": "Inglourious Basterds 2026",
   "season": "2026",
@@ -23,11 +23,47 @@
     "Unowned players are NOT necessarily free agents; waiver clearance is not verified.",
     "Transaction history is limited to the selected week."
   ],
-  "transaction_count": 3,
-  "latest_transaction_id": "1444550748376428544",
-  "latest_transaction_created": 1798770246169,
-  "latest_completed_transaction_id": "1444550748376428544",
+  "transaction_count": 4,
+  "latest_transaction_id": "1444921699706343424",
+  "latest_transaction_created": 1798858687858,
+  "latest_completed_transaction_id": "1444921699706343424",
   "transactions": [
+    {
+      "transaction_id": "1444921699706343424",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798858687858,
+      "status_updated": 1798858687858,
+      "creator_id": "997584125194194944",
+      "creator_team": "CommOnEverybody",
+      "roster_ids": [
+        4
+      ],
+      "adds": [
+        {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "LAR",
+          "name": "LAR DST",
+          "position": "DEF",
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "roster_id": 4
+        }
+      ],
+      "waiver_budget": [],
+      "draft_picks": []
+    },
     {
       "transaction_id": "1444550748376428544",
       "type": "waiver",
@@ -949,6 +985,14 @@
       "total_moves": 0,
       "players": [
         {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K",
@@ -1059,14 +1103,6 @@
           "team": "KC",
           "status": "Active",
           "injury_status": null
-        },
-        {
-          "player_id": "LAR",
-          "name": "LAR DST",
-          "position": "DEF",
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null
         }
       ],
       "starters": [
@@ -1095,12 +1131,12 @@
           "injury_status": null
         },
         {
-          "player_id": "4983",
-          "name": "DJ Moore",
+          "player_id": "12482",
+          "name": "Savion Williams",
           "position": "WR",
-          "team": "BUF",
+          "team": "GB",
           "status": "Active",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "12526",
@@ -1146,6 +1182,14 @@
       "reserve": [],
       "bench": [
         {
+          "player_id": "11637",
+          "name": "Keon Coleman",
+          "position": "WR",
+          "team": "BUF",
+          "status": "Active",
+          "injury_status": null
+        },
+        {
           "player_id": "12469",
           "name": "Dylan Sampson",
           "position": "RB",
@@ -1154,12 +1198,12 @@
           "injury_status": null
         },
         {
-          "player_id": "12482",
-          "name": "Savion Williams",
+          "player_id": "4983",
+          "name": "DJ Moore",
           "position": "WR",
-          "team": "GB",
+          "team": "BUF",
           "status": "Active",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "5045",
@@ -1182,14 +1226,6 @@
           "name": "Romeo Doubs",
           "position": "WR",
           "team": "NE",
-          "status": "Active",
-          "injury_status": null
-        },
-        {
-          "player_id": "LAR",
-          "name": "LAR DST",
-          "position": "DEF",
-          "team": "LAR",
           "status": "Active",
           "injury_status": null
         }
@@ -3466,6 +3502,7 @@
     "11628": 12,
     "11632": 12,
     "11635": 10,
+    "11637": 4,
     "11646": 6,
     "11729": 10,
     "11786": 4,
@@ -3515,7 +3552,6 @@
     "CIN": 2,
     "DET": 3,
     "KC": 4,
-    "LAR": 4,
     "CHI": 5,
     "JAX": 5,
     "MIN": 6,
@@ -3527,5 +3563,5 @@
     "CLE": 12,
     "NO": 12
   },
-  "published_at": "2027-01-01T23:00:40.747Z"
+  "published_at": "2027-01-02T03:00:40.859Z"
 }
